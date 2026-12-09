@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="4" fill="#111315"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="3" fill="none" stroke="#363C40" stroke-width="1"/>
+  <!-- Approved COA Tapered Crescent & Split-O Monogram in Muted Brass (#B49A68) -->
+  <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+  <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+  <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+</svg>

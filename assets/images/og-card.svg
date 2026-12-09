@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#111315"/>
+  <!-- Architectural Engineering Minimalism Structural Grid -->
+  <g stroke="#363C40" stroke-opacity="0.45" stroke-width="1">
+    <line x1="88" y1="0" x2="88" y2="630"/>
+    <line x1="1112" y1="0" x2="1112" y2="630"/>
+    <line x1="0" y1="88" x2="1200" y2="88"/>
+    <line x1="0" y1="542" x2="1200" y2="542"/>
+    <line x1="760" y1="88" x2="760" y2="542" stroke-dasharray="4 4"/>
+  </g>
+  <!-- Architectural Perspective Geometry -->
+  <g transform="translate(800, 140)" stroke="#363C40" stroke-width="1.2" fill="none">
+    <rect x="0" y="0" width="260" height="330" fill="#202428"/>
+    <line x1="0" y1="82" x2="260" y2="82"/>
+    <line x1="0" y1="165" x2="260" y2="165"/>
+    <line x1="0" y1="248" x2="260" y2="248"/>
+    <polyline points="32,292 84,248 84,165 148,165 148,82 224,38" stroke="#B49A68" stroke-width="2"/>
+    <circle cx="32" cy="292" r="4.5" fill="#B49A68"/>
+    <circle cx="84" cy="248" r="4.5" fill="#F2F0E9"/>
+    <circle cx="148" cy="165" r="4.5" fill="#B49A68"/>
+    <circle cx="224" cy="38" r="5" fill="#F2F0E9"/>
+  </g>
+  <!-- Approved COA Monogram & Spaced Wordmark -->
+  <g transform="translate(116, 118)">
+    <g transform="scale(1.15)">
+      <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+      <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+      <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+    </g>
+    <text x="86" y="38" fill="#F2F0E9" font-family="'Manrope', sans-serif" font-size="26" font-weight="600" letter-spacing="7">COLE OPUS ASIA</text>
+    <text x="88" y="60" fill="#92999E" font-family="'IBM Plex Mono', monospace" font-size="12" letter-spacing="2.5">COMMISSIONING STRATEGY &amp; TECHNICAL ASSURANCE</text>
+  </g>
+  <line x1="120" y1="246" x2="184" y2="246" stroke="#B49A68" stroke-width="2"/>
+  <text x="120" y="322" fill="#F2F0E9" font-family="'Manrope', sans-serif" font-size="50" font-weight="600">Readiness by design.</text>
+  <text x="120" y="382" fill="#F2F0E9" font-family="'Manrope', sans-serif" font-size="50" font-weight="500">Not by chance.</text>
+  <text x="120" y="444" fill="#92999E" font-family="'Inter', sans-serif" font-size="21">Data Centres &amp; Mission-Critical Infrastructure · Thailand &amp; Asia-Pacific</text>
+  <text x="120" y="516" fill="#B49A68" font-family="'IBM Plex Mono', monospace" font-size="14" letter-spacing="2">COLEOPUSASIA.COM  //  STRATEGY FIRST · EVIDENCE THROUGHOUT · READINESS AS THE OUTCOME</text>
+</svg>

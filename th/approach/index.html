@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แนวคิดด้าน Commissioning และความพร้อมในการเดินระบบจริง | Cole Opus Asia</title>
+  <meta name="description" content="เหตุใดการทำรายการทดสอบจนครบจึงไม่เท่ากับความพร้อมใช้งานจริง: แนวทางของ Cole Opus Asia ในการเชื่อมโยงข้อกำหนด การออกแบบ และหลักฐานทางวิศวกรรม">
+  <link rel="canonical" href="https://coleopusasia.com/th/approach/">
+  <link rel="alternate" hreflang="en" href="https://coleopusasia.com/approach/">
+  <link rel="alternate" hreflang="th" href="https://coleopusasia.com/th/approach/">
+  <link rel="alternate" hreflang="x-default" href="https://coleopusasia.com/approach/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cole Opus Asia">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:title" content="แนวคิดด้าน Commissioning และความพร้อมในการเดินระบบจริง | Cole Opus Asia">
+  <meta property="og:description" content="เหตุใดการทำรายการทดสอบจนครบจึงไม่เท่ากับความพร้อมใช้งานจริง: แนวทางของ Cole Opus Asia ในการเชื่อมโยงข้อกำหนด การออกแบบ และหลักฐานทางวิศวกรรม">
+  <meta property="og:url" content="https://coleopusasia.com/th/approach/">
+  <meta property="og:image" content="https://coleopusasia.com/assets/images/og-card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://coleopusasia.com/#organization",
+      "name": "Cole Opus Asia Co., Ltd.",
+      "alternateName": "Cole Opus Asia",
+      "url": "https://coleopusasia.com",
+      "email": "info@coleopusasia.com",
+      "description": "บริการที่ปรึกษาระดับอาวุโสด้านกลยุทธ์ Commissioning การทบทวนความพร้อมทางเทคนิค และ Operational Readiness สำหรับดาต้าเซ็นเตอร์ในประเทศไทยและเอเชียแปซิฟิก",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "TH"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Thailand"
+        },
+        {
+          "@type": "Country",
+          "name": "Singapore"
+        },
+        {
+          "@type": "Country",
+          "name": "Malaysia"
+        },
+        {
+          "@type": "Place",
+          "name": "Asia-Pacific"
+        }
+      ],
+      "knowsAbout": [
+        "Data Centre Commissioning Strategy",
+        "Technical Assurance and Readiness Reviews",
+        "Design Commissionability",
+        "Commissioning Process Optimisation",
+        "Integrated Systems Testing (IST)",
+        "Operational Readiness"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://coleopusasia.com/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "แนวคิดการทำงาน",
+          "item": "https://coleopusasia.com/th/approach/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
+  <div class="thai-review-banner" role="note">
+    <div class="container">
+      <strong>Governance Note:</strong> หมายเหตุด้านคุณภาพเนื้อหา: เนื้อหาภาษาไทยฉบับนี้อยู่ระหว่างขั้นตอนการตรวจทานโดยผู้เชี่ยวชาญด้านวิศวกรรมเจ้าของภาษา ก่อนเผยแพร่จริง (Subject to final native Thai review)
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="/th/" aria-label="Cole Opus Asia">
+        <svg width="42" height="42" viewBox="0 0 64 64" fill="none" aria-hidden="true" focusable="false">
+  <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+  <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+  <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+</svg>
+        <span>
+          <span class="brand-wordmark">COLE OPUS</span>
+          <span class="brand-sub">ASIA LTD</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="/th/">หน้าแรก</a>
+          <a class="nav-link" href="/th/approach/" aria-current="page">แนวคิดการทำงาน</a>
+          <a class="nav-link" href="/th/services/">บริการของเรา</a>
+          <a class="nav-link" href="/th/commissioning-reviews/">แพ็กเกจทบทวนความพร้อม</a>
+          <a class="nav-link" href="/th/insights/">บทความทางเทคนิค</a>
+          <a class="nav-link" href="/th/about/">เกี่ยวกับเรา</a>
+          <a class="nav-link" href="/th/contact/">ติดต่อเรา</a>
+        <!-- Reserved Integration Slot: The Commissioning Lab (unlinked until formal release approval; toggle ENABLE_COMMISSIONING_LAB in src/site_config.py) -->
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <a href="/approach/" lang="en-GB" hreflang="en">EN</a>
+          <a href="/th/approach/" lang="th" hreflang="th" aria-current="true">ไทย</a>
+        </div>
+        <a class="btn btn-sage btn-sm header-cta" href="/th/contact/">ปรึกษาโครงการของคุณ</a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">
+          <span>เมนู</span>
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+      <div class="mobile-drawer-links">
+        <a href="/th/">หน้าแรก</a>
+        <a href="/th/approach/" aria-current="page">แนวคิดการทำงาน</a>
+        <a href="/th/services/">บริการของเรา</a>
+        <a href="/th/commissioning-reviews/">แพ็กเกจทบทวนความพร้อม</a>
+        <a href="/th/insights/">บทความทางเทคนิค</a>
+        <a href="/th/about/">เกี่ยวกับเรา</a>
+        <a href="/th/contact/">ติดต่อเรา</a>
+      </div>
+      <a class="btn btn-sage" style="width:100%;" href="/th/contact/">ปรึกษาโครงการของคุณ</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section band-navy">
+      <div class="container">
+        <ol class="breadcrumbs"><li><a href="/th/">หน้าแรก</a> <span aria-hidden="true">/</span></li><li aria-current="page">แนวคิดการทำงาน</li></ol>
+        <div class="eyebrow">แนวคิดและหลักการทำงาน</div>
+        <h1 class="page-h1">Commissioning คือกระบวนการสร้างความพร้อมในการเดินระบบอย่างต่อเนื่อง</h1>
+        <p class="lead mb-0">บ่อยครั้งที่งาน Commissioning ถูกมองเป็นเพียงขั้นตอนตรวจเอกสารท้ายงานก่อสร้าง ที่ Cole Opus Asia เรามอง Commissioning เป็นศาสตร์ทางวิศวกรรมต้นน้ำที่กำหนดว่าจะสร้าง พิสูจน์ และรวบรวมหลักฐานความเชื่อมั่นอย่างไรตลอดทั้งวงจรชีวิตของอาคาร</p>
+      </div>
+    </section>
+
+    <section class="section band-alabaster">
+      <div class="container">
+        <article class="service-detail-block prose">
+          <span class="badge badge-navy">PRINCIPLE 01</span>
+          <h2 class="section-h2 mt-4">มุ่งเน้นความพร้อมใช้งานจริง ไม่ใช่แค่การทำรายการจนครบ</h2>
+          <p class="lead">กิจกรรมที่รายงานว่าทำเสร็จ ไม่ได้แปลว่าระบบพร้อมทำงานเสมอไป</p>
+            <p>รายงานความก้าวหน้าโครงการมักวัดผล Commissioning จากเปอร์เซ็นต์เอกสารที่เซ็นแล้วหรือจำนวนรายการคงค้างที่ปิดไป ตัวเลขเหล่านี้สะท้อนปริมาณงานที่ทำ แต่ไม่ได้บอกขีดความสามารถจริงของระบบ</p>
+            <p>งาน Commissioning ที่แท้จริงต้องตอบคำถามสองข้อ คือ ระบบสามารถทำงานตามหน้าที่ภายใต้สภาวะปกติ ผิดปกติ และสภาวะล้มเหลวได้อย่างปลอดภัยหรือไม่ และมีหลักฐานที่ตรวจสอบย้อนกลับได้เพียงพอสำหรับการตัดสินใจขั้นถัดไปหรือไม่</p>
+        </article>
+        <article class="service-detail-block prose">
+          <span class="badge badge-navy">PRINCIPLE 02</span>
+          <h2 class="section-h2 mt-4">งาน Commissioning เริ่มต้นตั้งแต่ก่อนลงมือก่อสร้าง</h2>
+          <p class="lead">การตัดสินใจตั้งแต่ขั้นนิยามและออกแบบ คือตัวกำหนดความยากง่ายของการทดสอบหน้างาน</p>
+            <p>ประสิทธิภาพ ระยะเวลา และความเสี่ยงของการทดสอบหน้างาน มักถูกกำหนดไปตั้งแต่ช่วงกำหนดความต้องการโครงการ การออกแบบผังระบบ สถาปัตยกรรมระบบควบคุม และการจัดซื้ออุปกรณ์หลัก</p>
+            <p>การมีส่วนร่วมตั้งแต่ต้นน้ำช่วยให้มั่นใจได้ว่าระบบมีจุดตัดแยกสำหรับส่งมอบงานเป็นเฟส มีจุดเชื่อมต่อเครื่องมือวัดและ Load Bank การทดสอบที่โรงงานช่วยลดความเสี่ยงได้จริง และไม่มีช่องว่างความรับผิดชอบระหว่างผู้รับเหมาแต่ละระบบ</p>
+        </article>
+        <article class="service-detail-block prose">
+          <span class="badge badge-navy">PRINCIPLE 03</span>
+          <h2 class="section-h2 mt-4">ข้อกำหนดโครงการคือตัวขับเคลื่อนการพิสูจน์ผล</h2>
+          <p class="lead">เชื่อมโยงตั้งแต่ความต้องการของเจ้าของโครงการ (OPR) สู่เกณฑ์ตรวจรับที่ชัดเจน</p>
+            <p>ทุกกิจกรรมการทดสอบควรตรวจสอบย้อนกลับไปยังข้อกำหนดเจ้าของโครงการ (OPR) เจตนารมณ์การออกแบบ (BoD) และเกณฑ์การยอมรับที่วัดผลได้โดยไม่คลุมเครือ</p>
+            <p>เมื่อข้อกำหนดเขียนไว้กว้างเกินไป เช่น &#x27;สลับแหล่งจ่ายไฟได้อย่างราบรื่น&#x27; โดยไม่ระบุกรอบเวลา ค่าความคลาดเคลื่อน หรือพฤติกรรมการแจ้งเตือน ทีมหน้างานจะต้องมาถกเถียงตีความกันระหว่างทดสอบ เราจึงวางโครงสร้างการพิสูจน์ผลให้ชัดเจนตั้งแต่ก่อนเริ่มงาน</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="lifecycle" class="section band-white">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">กระบวนการทำงานต่อเนื่องตลอดวงจรโครงการ</div>
+          <h2 class="section-h2">งาน Commissioning เริ่มต้นตั้งแต่ก่อนการก่อสร้างจะแล้วเสร็จ</h2>
+          <p class="lead mb-0">การมองว่า Commissioning เป็นเพียงกิจกรรมท้ายโครงการ จะยิ่งบีบอัดความเสี่ยงไว้ในช่วงเวลาที่แก้ไขได้ยากและมีต้นทุนสูงที่สุด เลือกดูแต่ละขั้นตอนด้านล่างเพื่อศึกษาว่าข้อกำหนดโครงการ การสะสมหลักฐาน และการทบทวนความพร้อม (Reviews 01–06) เชื่อมโยงกันอย่างไรตลอดทั้งวงจร</p>
+        </div>
+    <div class="lifecycle-module" data-lifecycle-module>
+      <svg class="lifecycle-spine-svg" viewBox="0 0 1095 142" role="img" aria-label="งาน Commissioning เริ่มต้นตั้งแต่ก่อนการก่อสร้างจะแล้วเสร็จ">
+  <line x1="65" y1="58" x2="1031" y2="58" stroke="#E5E2DA" stroke-width="4"/>
+  <line x1="65" y1="58" x2="1031" y2="58" stroke="#363C40" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M1031 104 C1031 128, 65 128, 65 104" fill="none" stroke="#B49A68" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <polygon points="65,99 60,108 70,108" fill="#B49A68"/>
+  <text x="548" y="136" text-anchor="middle" fill="#363C40" font-family="monospace" font-size="12">↻ ITERATIVE LESSONS LEARNED &amp; PHASED DELIVERY WORKSTREAMS</text>
+    <g data-svg-stage="0">
+      <circle cx="65" cy="58" r="8.5" fill="#111315" stroke="#B49A68" stroke-width="2.8"/>
+      <text x="65" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">01</text>
+      <text x="65" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">นิยามโครงการ</text>
+    </g>
+    <g data-svg-stage="1">
+      <circle cx="203" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="203" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">02</text>
+      <text x="203" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">การออกแบบ</text>
+    </g>
+    <g data-svg-stage="2">
+      <circle cx="341" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="341" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">03</text>
+      <text x="341" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">การจัดซื้อ</text>
+    </g>
+    <g data-svg-stage="3">
+      <circle cx="479" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="479" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">04</text>
+      <text x="479" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">ทดสอบนอกสถานที่</text>
+    </g>
+    <g data-svg-stage="4">
+      <circle cx="617" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="617" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">05</text>
+      <text x="617" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">งานก่อสร้าง</text>
+    </g>
+    <g data-svg-stage="5">
+      <circle cx="755" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="755" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">06</text>
+      <text x="755" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">ทดสอบรายระบบ</text>
+    </g>
+    <g data-svg-stage="6">
+      <circle cx="893" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="893" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">07</text>
+      <text x="893" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">ทดสอบบูรณาการ (IST)</text>
+    </g>
+    <g data-svg-stage="7">
+      <circle cx="1031" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="1031" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">08</text>
+      <text x="1031" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">ความพร้อมเดินระบบ</text>
+    </g>
+</svg>
+      <div class="lifecycle-tabs" role="tablist" aria-label="กระบวนการทำงานต่อเนื่องตลอดวงจรโครงการ">
+      <button type="button" class="lifecycle-tab" role="tab" id="app-lc-tab-01" aria-controls="app-lc-panel-01" aria-selected="true" tabindex="0" data-pct="14">
+        <span class="st-num">01</span>
+        <span class="st-label">นิยามโครงการ</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="app-lc-tab-02" aria-controls="app-lc-panel-02" aria-selected="false" tabindex="-1" data-pct="26">
+        <span class="st-num">02</span>
+        <span class="st-label">การออกแบบ</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="app-lc-tab-03" aria-controls="app-lc-panel-03" aria-selected="false" tabindex="-1" data-pct="38">
+        <span class="st-num">03</span>
+        <span class="st-label">การจัดซื้อ</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="app-lc-tab-04" aria-controls="app-lc-panel-04" aria-selected="false" tabindex="-1" data-pct="52">
+        <span class="st-num">04</span>
+        <span class="st-label">ทดสอบนอกสถานที่</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="app-lc-tab-05" aria-controls="app-lc-panel-05" aria-selected="false" tabindex="-1" data-pct="65">
+        <span class="st-num">05</span>
+        <span class="st-label">งานก่อสร้าง</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="app-lc-tab-06" aria-controls="app-lc-panel-06" aria-selected="false" tabindex="-1" data-pct="78">
+        <span class="st-num">06</span>
+        <span class="st-label">ทดสอบรายระบบ</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="app-lc-tab-07" aria-controls="app-lc-panel-07" aria-selected="false" tabindex="-1" data-pct="90">
+        <span class="st-num">07</span>
+        <span class="st-label">ทดสอบบูรณาการ (IST)</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="app-lc-tab-08" aria-controls="app-lc-panel-08" aria-selected="false" tabindex="-1" data-pct="100">
+        <span class="st-num">08</span>
+        <span class="st-label">ความพร้อมเดินระบบ</span>
+      </button>
+      </div>
+      <div class="lifecycle-progress-row">
+        <div class="lifecycle-progress-meta">
+          <span>ฐานคิดด้านข้อกำหนด: OPR → เจตนารมณ์การออกแบบ → เกณฑ์การตรวจรับที่วัดผลได้จริง</span>
+          <strong class="font-mono">ระดับความสมบูรณ์ของฐานหลักฐานสะสม: <span data-lifecycle-pct>14%</span></strong>
+        </div>
+        <div class="lifecycle-progress-track" aria-hidden="true">
+          <div class="lifecycle-progress-fill" data-lifecycle-fill style="width:14%;"></div>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="app-lc-panel-01" aria-labelledby="app-lc-tab-01">
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 01 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">การกำหนดนิยามและเป้าหมายโครงการ (Project Definition)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/th/commissioning-reviews/strategy-and-governance/">สอดคล้องกับ Review 01 · กลยุทธ์และการกำกับดูแล →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">บทบาทเชิงกลยุทธ์ด้าน Commissioning</strong>
+            <p class="text-sm mb-0">กำหนดข้อกำหนดเจ้าของโครงการ (OPR) เป้าหมายความมั่นคงของระบบ โครงสร้างการกำกับดูแล ขอบเขตความรับผิดชอบ (RACI) และจุดตัดสินใจ (Stage Gates)</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">หลักฐานความพร้อมที่สะสมในขั้นนี้</strong>
+            <p class="text-sm mb-0">เอกสาร OPR ต้นแบบ กฎบัตรการบริหารงาน Commissioning ตารางความรับผิดชอบข้ามสายงาน และแผนผัง Milestone</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">ความเสี่ยงที่ช่วยป้องกันตั้งแต่ต้นน้ำ</strong>
+            <p class="text-sm mb-0">ป้องกันช่องว่างความรับผิดชอบบริเวณรอยต่อระหว่างผู้ออกแบบ ผู้รับเหมา ผู้ผลิตอุปกรณ์ และทีม CxA อิสระ</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ รองรับการส่งมอบงานเป็นเฟส (Phased Delivery) การก่อสร้างแบบ Modular การทำงานเหลื่อมซ้อน และการนำบทเรียน (Lessons Learned) กลับไปพัฒนาระยะถัดไปอย่างต่อเนื่อง</span>
+          <strong class="font-mono">อิทธิพลต่อผลลัพธ์โครงการ: สูงที่สุด</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="app-lc-panel-02" aria-labelledby="app-lc-tab-02" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 02 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">การออกแบบเพื่อความสามารถในการทดสอบจริง (Design Commissionability)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/th/commissioning-reviews/design-commissionability/">สอดคล้องกับ Review 02 · ความสามารถในการทดสอบจากแบบ →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">บทบาทเชิงกลยุทธ์ด้าน Commissioning</strong>
+            <p class="text-sm mb-0">ตรวจสอบแผนผังระบบ จุดตัดแยก (Isolation Boundaries) ลำดับการทำงาน (SoO) และเกณฑ์การตรวจรับ เพื่อให้ระบบสามารถแยกทดสอบตามเฟสได้จริง</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">หลักฐานความพร้อมที่สะสมในขั้นนี้</strong>
+            <p class="text-sm mb-0">ตารางเชื่อมโยงข้อกำหนดกับวิธีพิสูจน์ผล (Verification Matrix) ตารางรอยต่อระหว่างระบบ และรายการแก้ไขแบบที่ปิดประเด็นแล้ว</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">ความเสี่ยงที่ช่วยป้องกันตั้งแต่ต้นน้ำ</strong>
+            <p class="text-sm mb-0">ตรวจพบจุดที่ขาดวาล์วตัดแยก ขาดจุดต่อ Load Bank หรือเกณฑ์การสลับโหลดที่คลุมเครือตั้งแต่อยู่ในกระดาษ</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ รองรับการส่งมอบงานเป็นเฟส (Phased Delivery) การก่อสร้างแบบ Modular การทำงานเหลื่อมซ้อน และการนำบทเรียน (Lessons Learned) กลับไปพัฒนาระยะถัดไปอย่างต่อเนื่อง</span>
+          <strong class="font-mono">อิทธิพลต่อผลลัพธ์โครงการ: สูงมาก</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="app-lc-panel-03" aria-labelledby="app-lc-tab-03" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 03 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">การจัดซื้อและกำหนดเงื่อนไขผู้ผลิต (Procurement)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/th/commissioning-reviews/construction-and-procurement-readiness/">สอดคล้องกับ Review 03 · ความพร้อมด้านจัดซื้อและก่อสร้าง →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">บทบาทเชิงกลยุทธ์ด้าน Commissioning</strong>
+            <p class="text-sm mb-0">ระบุข้อกำหนด FAT/FWT เอกสารซอฟต์แวร์ควบคุม ใบรับรองการสอบเทียบ (Calibration) และหน้าที่การเข้าร่วมทดสอบของผู้ผลิตไว้ในสัญญาจัดซื้อ</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">หลักฐานความพร้อมที่สะสมในขั้นนี้</strong>
+            <p class="text-sm mb-0">ทะเบียนเอกสารส่งมอบจากผู้ผลิต แผนการตรวจสอบและทดสอบ (ITP) และร่างสคริปต์การทดสอบจากโรงงาน</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">ความเสี่ยงที่ช่วยป้องกันตั้งแต่ต้นน้ำ</strong>
+            <p class="text-sm mb-0">ลดปัญหาตู้สวิตช์เกียร์ เครื่องกำเนิดไฟฟ้า ชิลเลอร์ หรือชุด Modular Skid ส่งถึงหน้างานโดยหลักฐานการทดสอบไม่ครบถ้วน</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ รองรับการส่งมอบงานเป็นเฟส (Phased Delivery) การก่อสร้างแบบ Modular การทำงานเหลื่อมซ้อน และการนำบทเรียน (Lessons Learned) กลับไปพัฒนาระยะถัดไปอย่างต่อเนื่อง</span>
+          <strong class="font-mono">อิทธิพลต่อผลลัพธ์โครงการ: สูง</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="app-lc-panel-04" aria-labelledby="app-lc-tab-04" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 04 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">การพิสูจน์สมรรถนะ ณ โรงงานผู้ผลิต (FAT / FWT)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/th/commissioning-reviews/construction-and-procurement-readiness/">สอดคล้องกับ Review 03 · การสอบทานงานทดสอบนอกสถานที่ →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">บทบาทเชิงกลยุทธ์ด้าน Commissioning</strong>
+            <p class="text-sm mb-0">พิสูจน์ขีดความสามารถของอุปกรณ์ ค่าการป้องกัน และโปรโตคอลสื่อสารกับระบบควบคุมตั้งแต่ในโรงงานก่อนจัดส่ง</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">หลักฐานความพร้อมที่สะสมในขั้นนี้</strong>
+            <p class="text-sm mb-0">บันทึกผล FAT/FWT ที่ผ่านการร่วมสังเกตการณ์ ข้อมูลเครื่องมือวัด และหลักฐานการปิดข้อบกพร่องก่อนขนส่ง</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">ความเสี่ยงที่ช่วยป้องกันตั้งแต่ต้นน้ำ</strong>
+            <p class="text-sm mb-0">ขจัดข้อผิดพลาดทางฮาร์ดแวร์และลอจิกควบคุมออกไปจากสายงานวิกฤต (Critical Path) ของหน้างานก่อสร้าง</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ รองรับการส่งมอบงานเป็นเฟส (Phased Delivery) การก่อสร้างแบบ Modular การทำงานเหลื่อมซ้อน และการนำบทเรียน (Lessons Learned) กลับไปพัฒนาระยะถัดไปอย่างต่อเนื่อง</span>
+          <strong class="font-mono">อิทธิพลต่อผลลัพธ์โครงการ: สูง</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="app-lc-panel-05" aria-labelledby="app-lc-tab-05" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 05 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">การก่อสร้างและเตรียมความพร้อมก่อนทดสอบ (Pre-Commissioning)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/th/commissioning-reviews/functional-test-readiness/">สอดคล้องกับ Review 03 และ Review 04 →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">บทบาทเชิงกลยุทธ์ด้าน Commissioning</strong>
+            <p class="text-sm mb-0">จัดระเบียบการส่งมอบงานติดตั้งตามขอบเขตระบบที่ทดสอบได้จริง (System-Scoped Turnover) ไม่ใช่ส่งมอบเฉพาะพื้นที่ห้อง พร้อมตรวจเช็กงานล้างท่อ ขันปอนด์ และ SAT</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">หลักฐานความพร้อมที่สะสมในขั้นนี้</strong>
+            <p class="text-sm mb-0">แฟ้มตรวจรับคุณภาพการติดตั้งรายระบบ เอกสารความปลอดภัยก่อนจ่ายไฟ และผล Pre-commissioning ที่ตรวจสอบแล้ว</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">ความเสี่ยงที่ช่วยป้องกันตั้งแต่ต้นน้ำ</strong>
+            <p class="text-sm mb-0">ป้องกันการระดมทีมทดสอบเข้าหน้างานทั้งที่ระบบยังไม่สมบูรณ์หรือยังไม่ได้ตัดแยกพื้นที่อย่างปลอดภัย</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ รองรับการส่งมอบงานเป็นเฟส (Phased Delivery) การก่อสร้างแบบ Modular การทำงานเหลื่อมซ้อน และการนำบทเรียน (Lessons Learned) กลับไปพัฒนาระยะถัดไปอย่างต่อเนื่อง</span>
+          <strong class="font-mono">อิทธิพลต่อผลลัพธ์โครงการ: การควบคุมจุดผ่านงาน</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="app-lc-panel-06" aria-labelledby="app-lc-tab-06" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 06 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">การทดสอบสมรรถนะและหน้าที่ของระบบ (Functional Testing / L4)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/th/commissioning-reviews/functional-test-readiness/">สอดคล้องกับ Review 04 · ความพร้อมก่อน Functional Testing →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">บทบาทเชิงกลยุทธ์ด้าน Commissioning</strong>
+            <p class="text-sm mb-0">พิสูจน์การทำงานของระบบไฟฟ้า เครื่องกล BMS/EPMS ระบบแจ้งเหตุเพลิงไหม้ และระบบรักษาความปลอดภัย ภายใต้โหลดและเกณฑ์ผ่าน/ไม่ผ่านที่ชัดเจน</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">หลักฐานความพร้อมที่สะสมในขั้นนี้</strong>
+            <p class="text-sm mb-0">รายงานยืนยันความพร้อมก่อนเริ่ม L4 ผลการทดสอบตามสคริปต์ กราฟแนวโน้ม (Trend Logs) และข้อมูลการวัดผลจริง</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">ความเสี่ยงที่ช่วยป้องกันตั้งแต่ต้นน้ำ</strong>
+            <p class="text-sm mb-0">หยุดยั้งการฝืนเริ่มทดสอบเมื่อเงื่อนไขยังไม่พร้อม ซึ่งมักทำให้ผลการทดสอบใช้ไม่ได้จริงหรือทิ้งปัญหาสะสมไปถึงขั้น IST</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ รองรับการส่งมอบงานเป็นเฟส (Phased Delivery) การก่อสร้างแบบ Modular การทำงานเหลื่อมซ้อน และการนำบทเรียน (Lessons Learned) กลับไปพัฒนาระยะถัดไปอย่างต่อเนื่อง</span>
+          <strong class="font-mono">อิทธิพลต่อผลลัพธ์โครงการ: การพิสูจน์สมรรถนะรายระบบ</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="app-lc-panel-07" aria-labelledby="app-lc-tab-07" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 07 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">การทดสอบการทำงานร่วมกันแบบบูรณาการ (IST / Level 5)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/th/commissioning-reviews/ist-readiness/">สอดคล้องกับ Review 05 · ความพร้อมก่อนทำ IST →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">บทบาทเชิงกลยุทธ์ด้าน Commissioning</strong>
+            <p class="text-sm mb-0">จำลองการทำงานร่วมกันทุกศาสตร์ ทั้งสภาวะปกติ การบำรุงรักษาระหว่างเดินเครื่อง ไฟดับทั้งอาคาร (Black-Building) และการล้มเหลวของระบบทำความเย็นหรือระบบควบคุม</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">หลักฐานความพร้อมที่สะสมในขั้นนี้</strong>
+            <p class="text-sm mb-0">ตารางความครอบคลุมของสถานการณ์จำลอง (Scenario Matrix) ข้อมูลตอบสนองของระบบจริง และรายงานประเมินความพร้อมด้าน IST</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">ความเสี่ยงที่ช่วยป้องกันตั้งแต่ต้นน้ำ</strong>
+            <p class="text-sm mb-0">เปิดเผยจุดบกพร่องของการค้างสถานะลอจิก การแจ้งเตือนล้นหน้าจอ (Alarm Floods) และช่องว่างเวลาในการกู้คืนระบบ</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ รองรับการส่งมอบงานเป็นเฟส (Phased Delivery) การก่อสร้างแบบ Modular การทำงานเหลื่อมซ้อน และการนำบทเรียน (Lessons Learned) กลับไปพัฒนาระยะถัดไปอย่างต่อเนื่อง</span>
+          <strong class="font-mono">อิทธิพลต่อผลลัพธ์โครงการ: การพิสูจน์ความทนทานต่อสภาวะวิกฤต</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="app-lc-panel-08" aria-labelledby="app-lc-tab-08" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 08 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">การส่งมอบและความพร้อมสู่การปฏิบัติการจริง (Operational Readiness)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/th/commissioning-reviews/handover-and-operational-readiness/">สอดคล้องกับ Review 06 · ความพร้อมก่อนส่งมอบและเดินระบบ →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">บทบาทเชิงกลยุทธ์ด้าน Commissioning</strong>
+            <p class="text-sm mb-0">สอบทานความครบถ้วนของหลักฐานตรวจรับ คู่มือปฏิบัติการปกติและฉุกเฉิน (SOP/EOP) การฝึกอบรมทีมเดินระบบ และการกำหนดผู้รับผิดชอบความเสี่ยงคงเหลือ</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">หลักฐานความพร้อมที่สะสมในขั้นนี้</strong>
+            <p class="text-sm mb-0">ตารางตรวจสอบหลักฐานการส่งมอบ ทะเบียนความเสี่ยงคงเหลือที่จัดลำดับแล้ว ข้อมูลสินทรัพย์ O&amp;M และบทสรุปข้อเสนอแนะเพื่อการรับมอบ</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">ความเสี่ยงที่ช่วยป้องกันตั้งแต่ต้นน้ำ</strong>
+            <p class="text-sm mb-0">แยกแยะระหว่าง &#x27;เอกสารที่ยังส่งไม่ครบ&#x27; กับ &#x27;ข้อบกพร่องทางเทคนิคจริง&#x27; เพื่อให้ผู้บริหารตัดสินใจเปิดใช้งาน (Ready for Service) ได้อย่างมั่นใจ</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ รองรับการส่งมอบงานเป็นเฟส (Phased Delivery) การก่อสร้างแบบ Modular การทำงานเหลื่อมซ้อน และการนำบทเรียน (Lessons Learned) กลับไปพัฒนาระยะถัดไปอย่างต่อเนื่อง</span>
+          <strong class="font-mono">ผลลัพธ์ปลายทาง: ความพร้อมที่พิสูจน์ได้จริง</strong>
+        </div>
+      </div>
+    </div>
+      </div>
+    </section>
+
+    <section class="section band-alabaster">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">การตัดสินใจบนพื้นฐานของหลักฐานจริง</div>
+          <h2 class="section-h2">การแยกแยะทางวิศวกรรม 6 ประการ เบื้องหลังการประเมินความพร้อม</h2>
+          <p class="lead mb-0">การขาดเอกสารหนึ่งฉบับไม่ได้แปลว่าอุปกรณ์เสียหายฉันใด การมีใบเช็กลิสต์ที่เซ็นครบก็ไม่ได้แปลว่าระบบพร้อมใช้งานฉันนั้น รายงานการสอบทานของเราจึงแยกแยะ 6 สถานะออกจากกันอย่างชัดเจน:</p>
+        </div>
+        <div class="grid-3">
+        <div class="card">
+          <div>
+            <h3 class="card-h3">01 · สมรรถนะที่พิสูจน์แล้ว (Verified Performance)</h3>
+            <p class="mb-0">ข้อมูลผลการวัดและหลักฐานที่ตรวจสอบย้อนกลับได้ ซึ่งพิสูจน์ว่าระบบทำงานผ่านเกณฑ์ที่กำหนดภายใต้สภาวะทดสอบจริง</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <h3 class="card-h3">02 · รายงานว่าดำเนินการเสร็จ (Reported Completion)</h3>
+            <p class="mb-0">การบันทึกในตารางติดตามงานว่ากิจกรรมเสร็จสิ้นแล้ว แต่ยังไม่ได้รับการสอบทานข้อมูลดิบหรือความถูกต้องของเกณฑ์ตัดสิน</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <h3 class="card-h3">03 · หลักฐานที่ยังขาดหาย (Missing Evidence)</h3>
+            <p class="mb-0">เอกสารเงื่อนไขเบื้องต้นหรือบันทึกผลทดสอบที่ยังไม่ได้ส่งมอบหรือจัดเก็บอย่างเป็นระบบ ซึ่งต้องระบุเป็นช่องว่างของหลักฐานอย่างตรงไปตรงมา</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <h3 class="card-h3">04 · ความเสี่ยงทางเทคนิคคงค้าง (Unresolved Technical Risk)</h3>
+            <p class="mb-0">ข้อบกพร่องที่ยังเปิดอยู่ รอยต่อระบบที่ยังไม่ได้พิสูจน์ การค้างค่า Override ชั่วคราว หรือความคลุมเครือของแบบที่อาจทำให้ผลทดสอบคลาดเคลื่อน</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <h3 class="card-h3">05 · ดุลยพินิจทางวิชาชีพ (Professional Judgement)</h3>
+            <p class="mb-0">การประเมินผลกระทบและแนวโน้มโดยวิศวกรอาวุโสในจุดที่ข้อมูลเชิงประจักษ์ยังไม่สมบูรณ์ พร้อมระบุเหตุผลรองรับอย่างโปร่งใส</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <h3 class="card-h3">06 · ความพร้อมที่พิสูจน์ได้จริง (Demonstrated Readiness)</h3>
+            <p class="mb-0">การมีหลักฐานสมรรถนะที่เพียงพอ ควบคู่กับการระบุและมีเจ้าภาพดูแลความเสี่ยงคงเหลืออย่างชัดเจน เพื่อรองรับการตัดสินใจเดินหน้า</p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-white">
+      <div class="container">
+        <div class="grid-2">
+        <div class="card">
+          <div>
+            <div class="eyebrow">ความเร็วที่เกิดจากกลยุทธ์ที่ดีกว่า</div>
+            <h2 class="card-h3" style="font-size:1.35rem;">ย่นระยะเวลาสู่วันเปิดใช้งาน โดยไม่ข้ามขั้นตอนการตรวจสอบที่สำคัญ</h2>
+            <p class="mb-0">ความพยายามประหยัดเวลาด้วยการลดทอนการตรวจความปลอดภัย ข้ามขั้นตอน Pre-commissioning หรือเริ่มทำ IST ทั้งที่ยังมีปัญหาค้างจากขั้น L4 มักจบลงด้วยการทดสอบล้มเหลวและการเสียเวลาแก้ปัญหาหน้างานมากกว่าเดิม ความเร็วที่ยั่งยืนเกิดจากการแบ่งขอบเขตระบบอย่างชัดเจน การทำ Progressive Commissioning การพิสูจน์ผลตั้งแต่อยู่ในโรงงาน และการลดงานซ้ำซ้อน (ทั้งนี้ ผลลัพธ์ด้านระยะเวลาขึ้นอยู่กับปัจจัยเฉพาะของแต่ละโครงการ โดยบริษัทไม่รับประกันตัวเลขการลดเวลาแบบตายตัว)</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <div class="eyebrow">สร้างศักยภาพ ไม่ใช่สร้างการพึ่งพา</div>
+            <h2 class="card-h3" style="font-size:1.35rem;">ส่งมอบความเข้มแข็งให้ทีมงานของลูกค้าเติบโตต่อไปได้ด้วยตนเอง</h2>
+            <p class="mb-0">งานที่ปรึกษาที่ดีต้องทิ้งระบบคิดและเครื่องมือที่ใช้งานต่อได้ไว้กับองค์กรลูกค้า เราส่งมอบไฟล์ตารางที่แก้ไขได้ อธิบายเหตุผลทางวิศวกรรมอย่างเปิดเผย และพัฒนาทักษะการตั้งคำถามและวิเคราะห์ปัญหาให้แก่ทีมงานในพื้นที่</p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-navy">
+      <div class="container" style="max-width:860px;">
+        <h2 class="section-h2">กำลังจะก้าวเข้าสู่จุดตัดสินใจหรือ Milestone สำคัญของโครงการใช่หรือไม่?</h2>
+        <p class="lead">ไม่ว่าคุณกำลังวางกลยุทธ์ Commissioning สำหรับแคมปัสใหม่ในพื้นที่ EEC ทบทวนแบบวิศวกรรม หรือประเมินความพร้อมก่อนทำ IST คุณสามารถเริ่มต้นพูดคุยทางอีเมลได้อย่างตรงไปตรงมา โดยไม่จำเป็นต้องผูกพันสัญญาขนาดใหญ่ล่วงหน้า</p>
+        <div class="btn-row">
+          <a class="btn btn-sage" href="/th/contact/?topic=strategy">ปรึกษาโครงการของคุณ</a>
+          <a class="btn btn-outline-light" href="/th/commissioning-reviews/">เปรียบเทียบรายละเอียดทั้ง 6 แพ็กเกจ →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-lockup" href="/th/">
+            <svg width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true" focusable="false">
+  <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+  <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+  <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+</svg>
+            <span>
+              <span class="brand-wordmark">COLE OPUS</span>
+              <span class="brand-sub">ASIA LTD</span>
+            </span>
+          </a>
+          <p class="text-sm mt-4" style="color:var(--coa-warm-ivory); max-width:44ch;">ที่ปรึกษาระดับอาวุโสด้านกลยุทธ์ Commissioning การสอบทานความพร้อมทางเทคนิค (Technical Assurance) และการเตรียมความพร้อมสู่การเดินระบบจริง (Operational Readiness) สำหรับดาต้าเซ็นเตอร์และโครงสร้างพื้นฐานสำคัญ</p>
+          <p class="text-xs font-mono mt-4" style="color:var(--coa-muted-brass);">เริ่มด้วยกลยุทธ์ ยึดมั่นในหลักฐาน มุ่งสู่ความพร้อมใช้งานจริง</p>
+          <p class="text-xs mt-4" style="color:var(--coa-steel-grey);">ตั้งอยู่ในประเทศไทย — สนับสนุนโครงการในกรุงเทพฯ พื้นที่เขตพัฒนาพิเศษภาคตะวันออก (EEC) สิงคโปร์ มาเลเซีย และภูมิภาคเอเชียแปซิฟิก</p>
+          <p class="text-sm mt-4"><a href="mailto:info@coleopusasia.com" style="color:var(--coa-warm-ivory); font-weight:600;">info@coleopusasia.com</a></p>
+        </div>
+        <div>
+          <h2 class="footer-heading">เมนูหลัก</h2>
+          <ul class="footer-links">
+            <li><a href="/th/">หน้าแรก</a></li>
+            <li><a href="/th/approach/">แนวคิดการทำงาน</a></li>
+            <li><a href="/th/services/">บริการของเรา</a></li>
+            <li><a href="/th/commissioning-reviews/">แพ็กเกจทบทวนความพร้อม</a></li>
+            <li><a href="/th/insights/">บทความทางเทคนิค</a></li>
+            <li><a href="/th/about/">เกี่ยวกับเรา</a></li>
+            <li><a href="/th/contact/">ติดต่อเรา</a></li>
+            <li><a href="/th/privacy/">ประกาศความเป็นส่วนตัว (PDPA)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">แพ็กเกจทบทวนความพร้อม (01–06)</h2>
+          <ul class="footer-links">
+            <li><a href="/th/commissioning-reviews/strategy-and-governance/">01 · กลยุทธ์และโครงสร้างการกำกับดูแล (Strategy &amp; Governance)</a></li>
+            <li><a href="/th/commissioning-reviews/design-commissionability/">02 · ความสามารถในการทดสอบจากแบบ (Design Commissionability)</a></li>
+            <li><a href="/th/commissioning-reviews/construction-and-procurement-readiness/">03 · ความพร้อมด้านการจัดซื้อและงานก่อสร้าง (Construction &amp; Procurement Readiness)</a></li>
+            <li><a href="/th/commissioning-reviews/functional-test-readiness/">04 · ความพร้อมก่อนการทดสอบสมรรถนะระบบ (Functional Test Readiness)</a></li>
+            <li><a href="/th/commissioning-reviews/ist-readiness/">05 · ความพร้อมก่อนการทดสอบระบบแบบบูรณาการ (IST Readiness)</a></li>
+            <li><a href="/th/commissioning-reviews/handover-and-operational-readiness/">06 · ความพร้อมก่อนส่งมอบและเดินระบบจริง (Handover &amp; Operational Readiness)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Cole Opus Asia Co., Ltd. สงวนลิขสิทธิ์</span>
+        <span><a href="/th/privacy/" style="color:var(--coa-warm-ivory);">ประกาศความเป็นส่วนตัว (PDPA)</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

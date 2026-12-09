@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>บทความและมุมมองทางวิศวกรรมด้าน Commissioning | Cole Opus Asia</title>
+  <meta name="description" content="มุมมองเชิงลึกด้านกลยุทธ์ Commissioning สำหรับดาต้าเซ็นเตอร์ รอยต่อระบบควบคุม BMS การทดสอบจากโรงงาน และการประเมินหลักฐานความพร้อม">
+  <link rel="canonical" href="https://coleopusasia.com/th/insights/">
+  <link rel="alternate" hreflang="en" href="https://coleopusasia.com/insights/">
+  <link rel="alternate" hreflang="th" href="https://coleopusasia.com/th/insights/">
+  <link rel="alternate" hreflang="x-default" href="https://coleopusasia.com/insights/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cole Opus Asia">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:title" content="บทความและมุมมองทางวิศวกรรมด้าน Commissioning | Cole Opus Asia">
+  <meta property="og:description" content="มุมมองเชิงลึกด้านกลยุทธ์ Commissioning สำหรับดาต้าเซ็นเตอร์ รอยต่อระบบควบคุม BMS การทดสอบจากโรงงาน และการประเมินหลักฐานความพร้อม">
+  <meta property="og:url" content="https://coleopusasia.com/th/insights/">
+  <meta property="og:image" content="https://coleopusasia.com/assets/images/og-card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://coleopusasia.com/#organization",
+      "name": "Cole Opus Asia Co., Ltd.",
+      "alternateName": "Cole Opus Asia",
+      "url": "https://coleopusasia.com",
+      "email": "info@coleopusasia.com",
+      "description": "บริการที่ปรึกษาระดับอาวุโสด้านกลยุทธ์ Commissioning การทบทวนความพร้อมทางเทคนิค และ Operational Readiness สำหรับดาต้าเซ็นเตอร์ในประเทศไทยและเอเชียแปซิฟิก",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "TH"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Thailand"
+        },
+        {
+          "@type": "Country",
+          "name": "Singapore"
+        },
+        {
+          "@type": "Country",
+          "name": "Malaysia"
+        },
+        {
+          "@type": "Place",
+          "name": "Asia-Pacific"
+        }
+      ],
+      "knowsAbout": [
+        "Data Centre Commissioning Strategy",
+        "Technical Assurance and Readiness Reviews",
+        "Design Commissionability",
+        "Commissioning Process Optimisation",
+        "Integrated Systems Testing (IST)",
+        "Operational Readiness"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://coleopusasia.com/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "บทความทางเทคนิค",
+          "item": "https://coleopusasia.com/th/insights/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
+  <div class="thai-review-banner" role="note">
+    <div class="container">
+      <strong>Governance Note:</strong> หมายเหตุด้านคุณภาพเนื้อหา: เนื้อหาภาษาไทยฉบับนี้อยู่ระหว่างขั้นตอนการตรวจทานโดยผู้เชี่ยวชาญด้านวิศวกรรมเจ้าของภาษา ก่อนเผยแพร่จริง (Subject to final native Thai review)
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="/th/" aria-label="Cole Opus Asia">
+        <svg width="42" height="42" viewBox="0 0 64 64" fill="none" aria-hidden="true" focusable="false">
+  <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+  <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+  <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+</svg>
+        <span>
+          <span class="brand-wordmark">COLE OPUS</span>
+          <span class="brand-sub">ASIA LTD</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="/th/">หน้าแรก</a>
+          <a class="nav-link" href="/th/approach/">แนวคิดการทำงาน</a>
+          <a class="nav-link" href="/th/services/">บริการของเรา</a>
+          <a class="nav-link" href="/th/commissioning-reviews/">แพ็กเกจทบทวนความพร้อม</a>
+          <a class="nav-link" href="/th/insights/" aria-current="page">บทความทางเทคนิค</a>
+          <a class="nav-link" href="/th/about/">เกี่ยวกับเรา</a>
+          <a class="nav-link" href="/th/contact/">ติดต่อเรา</a>
+        <!-- Reserved Integration Slot: The Commissioning Lab (unlinked until formal release approval; toggle ENABLE_COMMISSIONING_LAB in src/site_config.py) -->
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <a href="/insights/" lang="en-GB" hreflang="en">EN</a>
+          <a href="/th/insights/" lang="th" hreflang="th" aria-current="true">ไทย</a>
+        </div>
+        <a class="btn btn-sage btn-sm header-cta" href="/th/contact/">ปรึกษาโครงการของคุณ</a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">
+          <span>เมนู</span>
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+      <div class="mobile-drawer-links">
+        <a href="/th/">หน้าแรก</a>
+        <a href="/th/approach/">แนวคิดการทำงาน</a>
+        <a href="/th/services/">บริการของเรา</a>
+        <a href="/th/commissioning-reviews/">แพ็กเกจทบทวนความพร้อม</a>
+        <a href="/th/insights/" aria-current="page">บทความทางเทคนิค</a>
+        <a href="/th/about/">เกี่ยวกับเรา</a>
+        <a href="/th/contact/">ติดต่อเรา</a>
+      </div>
+      <a class="btn btn-sage" style="width:100%;" href="/th/contact/">ปรึกษาโครงการของคุณ</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section band-navy">
+      <div class="container">
+        <ol class="breadcrumbs"><li><a href="/th/">หน้าแรก</a> <span aria-hidden="true">/</span></li><li aria-current="page">บทความทางเทคนิค</li></ol>
+        <div class="eyebrow">บทความและมุมมองทางเทคนิค</div>
+        <h1 class="page-h1">มุมมองเชิงปฏิบัติว่าด้วยกลยุทธ์ Commissioning หลักฐานทางวิศวกรรม และความพร้อมเดินระบบ</h1>
+        <p class="lead mb-0">โครงสร้างบทความและกรอบความคิดจากประสบการณ์การทำงานจริงของ Cole Opus Asia ว่าด้วยเหตุผลที่โครงการซับซ้อนมักสะดุดในช่วงท้าย และวิธีใช้กลยุทธ์ต้นน้ำเพื่อยกระดับผลลัพธ์การส่งมอบ</p>
+      </div>
+    </section>
+
+    <section class="section band-alabaster">
+      <div class="container">
+        <div class="boundary-box" style="margin-bottom:28px; background:var(--coa-pure-white);">
+          ชุดหัวข้อบทความทางเทคนิค — แต่ละหัวข้อด้านล่างสรุปประเด็นหลักจากแนวปฏิบัติงานของ COA หากต้องการแลกเปลี่ยนว่าประเด็นเหล่านี้เกี่ยวข้องกับโครงการของคุณอย่างไร สามารถติดต่อพูดคุยกับเราได้โดยตรง
+        </div>
+        <div class="filter-bar" data-insights-filter role="group" aria-label="Filter perspectives by theme">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">ทุกหมวดหมู่</button>
+          <button type="button" class="filter-btn" data-filter="governance" aria-pressed="false">การกำกับดูแลและหลักฐาน</button>
+          <button type="button" class="filter-btn" data-filter="strategy" aria-pressed="false">กลยุทธ์และความเร็วโครงการ</button>
+          <button type="button" class="filter-btn" data-filter="integration" aria-pressed="false">ระบบควบคุมและรอยต่อระบบ</button>
+          <button type="button" class="filter-btn" data-filter="practice" aria-pressed="false">การออกแบบและศักยภาพทีม</button>
+        </div>
+        <div class="grid-3">
+          <article class="card" data-insight-category="governance">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="badge badge-steel">การกำกับดูแลและการสอบทาน</span>
+                <span class="font-mono text-xs muted">PERSPECTIVE 01</span>
+              </div>
+              <h2 class="card-h3 mt-4">เหตุใดการทำรายการครบ จึงไม่เท่ากับความพร้อมใช้งานจริง (Why Completion Is Not Readiness)</h2>
+              <p>ทำไมตัวเลขเช็กลิสต์ที่เซ็นครบ 98% จึงยังไม่สามารถยืนยันได้ว่าดาต้าเซ็นเตอร์จะรับมือเหตุการณ์ไฟดับได้จริง และวิธีปรับรายงานผู้บริหารให้ยึดโยงกับสมรรถนะที่พิสูจน์แล้ว</p>
+              <ul class="check-list mt-4">
+              <li>ความแตกต่างระหว่างปริมาณเอกสารที่ทำเสร็จ กับความสามารถของระบบภายใต้สภาวะผิดปกติ</li>
+              <li>การวางโครงสร้างรายงาน Stage Gate โดยยึดเงื่อนไขความพร้อมเป็นตัวตั้ง</li>
+              <li>การป้องกันการเร่งเข้าสู่ Functional Testing และ IST ก่อนเวลาอันควร</li>
+              </ul>
+            </div>
+            <a class="card-footer-link" href="/th/contact/?topic=general">ปรึกษาโครงการของคุณ →</a>
+          </article>
+          <article class="card" data-insight-category="strategy">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="badge badge-steel">กลยุทธ์โครงการ</span>
+                <span class="font-mono text-xs muted">PERSPECTIVE 02</span>
+              </div>
+              <h2 class="card-h3 mt-4">กลยุทธ์ Commissioning ในฐานะตัวช่วยให้เปิดใช้งานได้เร็วขึ้นอย่างปลอดภัย</h2>
+              <p>การแบ่งขอบเขตระบบตามเฟส การเตรียมเงื่อนไขผู้ผลิตตั้งแต่เนิ่น ๆ และการลดงานแก้ไขซ้ำซ้อน ช่วยปกป้องกำหนดการส่งมอบได้อย่างไรโดยไม่ต้องลดมาตรฐานการทดสอบ</p>
+              <ul class="check-list mt-4">
+              <li>การจัดแนวเขตระบบไฟฟ้า เครื่องกล และควบคุมให้สอดคล้องกับการส่งมอบกำลังไฟฟ้าเป็นเฟส</li>
+              <li>การใช้จุด Hold Points ที่ชัดเจนเพื่อลดการระดมทีมพยานเก้อหน้างาน</li>
+              <li>เหตุผลที่การลัดขั้นตอน Pre-commissioning มักทำให้แผนงานรวมล่าช้ากว่าเดิม</li>
+              </ul>
+            </div>
+            <a class="card-footer-link" href="/th/contact/?topic=general">ปรึกษาโครงการของคุณ →</a>
+          </article>
+          <article class="card" data-insight-category="governance">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="badge badge-steel">แนวปฏิบัติทางวิศวกรรม</span>
+                <span class="font-mono text-xs muted">PERSPECTIVE 03</span>
+              </div>
+              <h2 class="card-h3 mt-4">ข้อจำกัดของการพึ่งพาเพียงใบรายการตรวจเช็ก (Checklists)</h2>
+              <p>เช็กลิสต์ช่วยป้องกันการลืมขั้นตอนพื้นฐาน แต่ไม่สามารถทดแทนความเข้าใจพฤติกรรมเชื่อมโยงของระบบเมื่อเกิดสภาวะผิดปกติ</p>
+              <ul class="check-list mt-4">
+              <li>การสังเกตปัญหา &#x27;ติ๊กผ่านตามฟอร์ม&#x27; ทั้งที่ค่าเซนเซอร์หรือลอจิกเบื้องหลังยังไม่ถูกต้อง</li>
+              <li>การกำหนดเกณฑ์ผ่าน/ไม่ผ่านเชิงปริมาณที่ชัดเจนก่อนลงมือทดสอบ</li>
+              <li>การฝึกให้วิศวกรตรวจสอบพฤติกรรมจริงของเครื่องจักรควบคู่กับหน้าจอกราฟิก BMS</li>
+              </ul>
+            </div>
+            <a class="card-footer-link" href="/th/contact/?topic=general">ปรึกษาโครงการของคุณ →</a>
+          </article>
+          <article class="card" data-insight-category="practice">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="badge badge-steel">วัฒนธรรมทางเทคนิค</span>
+                <span class="font-mono text-xs muted">PERSPECTIVE 04</span>
+              </div>
+              <h2 class="card-h3 mt-4">ความสำคัญของดุลยพินิจทางวิศวกรรมในการร่วมทดสอบระบบ</h2>
+              <p>การแยกแยะระหว่างข้อบกพร่องจากการติดตั้งจริง กับโจทย์คำถามด้านการออกแบบที่เพิ่งค้นพบระหว่างการทดสอบ และการสร้างบรรยากาศที่ทีมกล้าแจ้งปัญหาล่วงหน้า</p>
+              <ul class="check-list mt-4">
+              <li>การประเมินสถานการณ์จำลองที่ซับซ้อนโดยยึดข้อกำหนดการออกแบบ (BoD) ที่ตกลงกันไว้</li>
+              <li>การสร้างความไว้วางใจทางวิชาชีพเพื่อให้หน้างานแจ้งงานที่ยังไม่เสร็จก่อนถึงวันนัดทดสอบ</li>
+              <li>ความสมดุลระหว่างความเข้มงวดทางวิศวกรรมกับการให้เกียรติทุกฝ่ายในโครงการ</li>
+              </ul>
+            </div>
+            <a class="card-footer-link" href="/th/contact/?topic=general">ปรึกษาโครงการของคุณ →</a>
+          </article>
+          <article class="card" data-insight-category="strategy">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="badge badge-steel">ห่วงโซ่อุปทานและ FAT/FWT</span>
+                <span class="font-mono text-xs muted">PERSPECTIVE 05</span>
+              </div>
+              <h2 class="card-h3 mt-4">การทดสอบนอกสถานที่และการพิสูจน์ความพร้อมแบบก้าวหน้า (Progressive Verification)</h2>
+              <p>การใช้ประโยชน์จาก FAT/FWT สำหรับตู้สวิตช์เกียร์ เครื่องกำเนิดไฟฟ้า ชิลเลอร์ และชุด Modular Skid เพื่อขจัดปัญหาการเชื่อมต่อก่อนส่งถึงกรุงเทพฯ หรือพื้นที่ EEC</p>
+              <ul class="check-list mt-4">
+              <li>การระบุเงื่อนไขทดสอบลอจิกควบคุมและการสื่อสารไว้ในเอกสารจัดซื้อตั้งแต่ต้น</li>
+              <li>การป้องกันไม่ให้รายการแก้ไขค้างจากโรงงานถูกส่งต่อมาเป็นภาระเงียบที่หน้างานก่อสร้าง</li>
+              <li>การเชื่อมโยงผลทดสอบโรงงานเข้าสู่ฐานข้อมูลการทดสอบระดับ L3 และ L4 อย่างเป็นระบบ</li>
+              </ul>
+            </div>
+            <a class="card-footer-link" href="/th/contact/?topic=general">ปรึกษาโครงการของคุณ →</a>
+          </article>
+          <article class="card" data-insight-category="integration">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="badge badge-steel">การบูรณาการระบบ</span>
+                <span class="font-mono text-xs muted">PERSPECTIVE 06</span>
+              </div>
+              <h2 class="card-h3 mt-4">ระบบ BMS และระบบควบคุม ในฐานะรอยต่อชี้ชะตาความสำเร็จของโครงการ</h2>
+              <p>อุปกรณ์ไฟฟ้าและเครื่องกลมักผ่านการทดสอบเดี่ยวได้ไม่ยาก แต่โครงการจำนวนมากสะดุดในขั้น IST บริเวณรอยต่อคำสั่งควบคุมระหว่างระบบ</p>
+              <ul class="check-list mt-4">
+              <li>การสอบทาน Sequence of Operations (SoO) การค้างสถานะลอจิก และค่าเริ่มต้นเมื่อเซนเซอร์ขัดข้อง</li>
+              <li>การป้องกันปัญหาการแจ้งเตือนท่วมหน้าจอ (Alarm Floods) ระหว่างจำลองเหตุการณ์ไฟดับและไฟกลับคืน</li>
+              <li>ความชัดเจนของขอบเขตงานระหว่างชุดควบคุมติดมากับเครื่องจักรและผู้วางระบบ BMS หลัก</li>
+              </ul>
+            </div>
+            <a class="card-footer-link" href="/th/contact/?topic=general">ปรึกษาโครงการของคุณ →</a>
+          </article>
+          <article class="card" data-insight-category="practice">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="badge badge-steel">การออกแบบเพื่อการทดสอบ</span>
+                <span class="font-mono text-xs muted">PERSPECTIVE 07</span>
+              </div>
+              <h2 class="card-h3 mt-4">การออกแบบระบบวิศวกรรมให้สามารถทดสอบและตรวจรับได้จริง</h2>
+              <p>จุดบอดด้านการออกแบบที่พบบ่อยในดาต้าเซ็นเตอร์ เช่น ขาดวาล์วตัดแยก ขาดจุดต่อ Load Bank ตำแหน่งเซนเซอร์เข้าถึงไม่ได้ และการป้องกันด้วย Review 02</p>
+              <ul class="check-list mt-4">
+              <li>การตรวจสอบแผนการขยายเฟสถัดไปในขณะที่ห้องดาต้าฮอลล์เฟสแรกเริ่มเดินเครื่องมีโหลดจริงแล้ว</li>
+              <li>การผูกข้อกำหนด OPR ทุกข้อเข้ากับวิธีการทดสอบที่ปลอดภัยและทำได้จริง</li>
+              <li>การปิดช่องว่างตาราง Cause &amp; Effect ระหว่างระบบไฟฟ้า เครื่องกล และระบบป้องกันอัคคีภัย</li>
+              </ul>
+            </div>
+            <a class="card-footer-link" href="/th/contact/?topic=general">ปรึกษาโครงการของคุณ →</a>
+          </article>
+          <article class="card" data-insight-category="practice">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="badge badge-steel">การพัฒนาทีมงาน</span>
+                <span class="font-mono text-xs muted">PERSPECTIVE 08</span>
+              </div>
+              <h2 class="card-h3 mt-4">การสร้างทีม Commissioning ที่แข็งแกร่งอย่างยั่งยืน</h2>
+              <p>โครงการที่ประสบความสำเร็จอย่างสม่ำเสมอไม่ได้พึ่งพาวีรบุรุษไม่กี่คนที่เข้ามาดับไฟท้ายโครงการ แต่อาศัยกระบวนการที่ชัดเจนและทีมงานที่ทำพื้นฐานให้ดีทุกวัน</p>
+              <ul class="check-list mt-4">
+              <li>รูปแบบการถ่ายทอดประสบการณ์จริงจากผู้เชี่ยวชาญสากลสู่วิศวกรในประเทศไทย</li>
+              <li>การฝึกทักษะการวิเคราะห์เหตุและผลทางวิศวกรรม แทนการทำหน้าที่เพียงติดตามเอกสาร</li>
+              <li>เหตุผลที่การดูแลคนทำงานไม่ให้หมดไฟส่งผลโดยตรงต่อความปลอดภัยและคุณภาพทางเทคนิค</li>
+              </ul>
+            </div>
+            <a class="card-footer-link" href="/th/contact/?topic=general">ปรึกษาโครงการของคุณ →</a>
+          </article>
+          <article class="card" data-insight-category="governance">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span class="badge badge-steel">หลักฐานและการส่งมอบ</span>
+                <span class="font-mono text-xs muted">PERSPECTIVE 09</span>
+              </div>
+              <h2 class="card-h3 mt-4">เข้าใจความหมายที่แท้จริงของหลักฐานการทดสอบก่อนรับมอบงาน</h2>
+              <p>กรอบแนวคิดสำหรับผู้อำนวยการโครงการในการตรวจแฟ้มส่งมอบงาน แยกแยะข้อมูลที่สอบเทียบแล้ว ข้อกล่าวอ้าง เอกสารที่ขาด และความเสี่ยงคงเหลือที่มีเจ้าภาพดูแล</p>
+              <ul class="check-list mt-4">
+              <li>การประยุกต์ใช้ระดับความเชื่อมั่นของหลักฐาน (สูง / กลาง / ต่ำ) ณ จุดตัดสินใจ</li>
+              <li>การผ่าทางตันช่วงส่งมอบงานด้วยการกำหนดมาตรการควบคุมและผู้รับผิดชอบที่ชัดเจน</li>
+              <li>การจัดระเบียบข้อมูล Commissioning ให้พร้อมใช้งานตั้งแต่วันแรกของทีมเดินระบบและซ่อมบำรุง</li>
+              </ul>
+            </div>
+            <a class="card-footer-link" href="/th/contact/?topic=general">ปรึกษาโครงการของคุณ →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-lockup" href="/th/">
+            <svg width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true" focusable="false">
+  <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+  <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+  <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+</svg>
+            <span>
+              <span class="brand-wordmark">COLE OPUS</span>
+              <span class="brand-sub">ASIA LTD</span>
+            </span>
+          </a>
+          <p class="text-sm mt-4" style="color:var(--coa-warm-ivory); max-width:44ch;">ที่ปรึกษาระดับอาวุโสด้านกลยุทธ์ Commissioning การสอบทานความพร้อมทางเทคนิค (Technical Assurance) และการเตรียมความพร้อมสู่การเดินระบบจริง (Operational Readiness) สำหรับดาต้าเซ็นเตอร์และโครงสร้างพื้นฐานสำคัญ</p>
+          <p class="text-xs font-mono mt-4" style="color:var(--coa-muted-brass);">เริ่มด้วยกลยุทธ์ ยึดมั่นในหลักฐาน มุ่งสู่ความพร้อมใช้งานจริง</p>
+          <p class="text-xs mt-4" style="color:var(--coa-steel-grey);">ตั้งอยู่ในประเทศไทย — สนับสนุนโครงการในกรุงเทพฯ พื้นที่เขตพัฒนาพิเศษภาคตะวันออก (EEC) สิงคโปร์ มาเลเซีย และภูมิภาคเอเชียแปซิฟิก</p>
+          <p class="text-sm mt-4"><a href="mailto:info@coleopusasia.com" style="color:var(--coa-warm-ivory); font-weight:600;">info@coleopusasia.com</a></p>
+        </div>
+        <div>
+          <h2 class="footer-heading">เมนูหลัก</h2>
+          <ul class="footer-links">
+            <li><a href="/th/">หน้าแรก</a></li>
+            <li><a href="/th/approach/">แนวคิดการทำงาน</a></li>
+            <li><a href="/th/services/">บริการของเรา</a></li>
+            <li><a href="/th/commissioning-reviews/">แพ็กเกจทบทวนความพร้อม</a></li>
+            <li><a href="/th/insights/">บทความทางเทคนิค</a></li>
+            <li><a href="/th/about/">เกี่ยวกับเรา</a></li>
+            <li><a href="/th/contact/">ติดต่อเรา</a></li>
+            <li><a href="/th/privacy/">ประกาศความเป็นส่วนตัว (PDPA)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">แพ็กเกจทบทวนความพร้อม (01–06)</h2>
+          <ul class="footer-links">
+            <li><a href="/th/commissioning-reviews/strategy-and-governance/">01 · กลยุทธ์และโครงสร้างการกำกับดูแล (Strategy &amp; Governance)</a></li>
+            <li><a href="/th/commissioning-reviews/design-commissionability/">02 · ความสามารถในการทดสอบจากแบบ (Design Commissionability)</a></li>
+            <li><a href="/th/commissioning-reviews/construction-and-procurement-readiness/">03 · ความพร้อมด้านการจัดซื้อและงานก่อสร้าง (Construction &amp; Procurement Readiness)</a></li>
+            <li><a href="/th/commissioning-reviews/functional-test-readiness/">04 · ความพร้อมก่อนการทดสอบสมรรถนะระบบ (Functional Test Readiness)</a></li>
+            <li><a href="/th/commissioning-reviews/ist-readiness/">05 · ความพร้อมก่อนการทดสอบระบบแบบบูรณาการ (IST Readiness)</a></li>
+            <li><a href="/th/commissioning-reviews/handover-and-operational-readiness/">06 · ความพร้อมก่อนส่งมอบและเดินระบบจริง (Handover &amp; Operational Readiness)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Cole Opus Asia Co., Ltd. สงวนลิขสิทธิ์</span>
+        <span><a href="/th/privacy/" style="color:var(--coa-warm-ivory);">ประกาศความเป็นส่วนตัว (PDPA)</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

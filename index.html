@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cole Opus Asia | Data Centre Commissioning Strategy &amp; Technical Assurance</title>
+  <meta name="description" content="Senior-led commissioning strategy, readiness reviews and operational readiness consultancy for data centres and mission-critical infrastructure in Thailand and APAC.">
+  <link rel="canonical" href="https://coleopusasia.com/">
+  <link rel="alternate" hreflang="en" href="https://coleopusasia.com/">
+  <link rel="alternate" hreflang="th" href="https://coleopusasia.com/th/">
+  <link rel="alternate" hreflang="x-default" href="https://coleopusasia.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cole Opus Asia">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Cole Opus Asia | Data Centre Commissioning Strategy &amp; Technical Assurance">
+  <meta property="og:description" content="Senior-led commissioning strategy, readiness reviews and operational readiness consultancy for data centres and mission-critical infrastructure in Thailand and APAC.">
+  <meta property="og:url" content="https://coleopusasia.com/">
+  <meta property="og:image" content="https://coleopusasia.com/assets/images/og-card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://coleopusasia.com/#organization",
+      "name": "Cole Opus Asia Co., Ltd.",
+      "alternateName": "Cole Opus Asia",
+      "url": "https://coleopusasia.com",
+      "email": "info@coleopusasia.com",
+      "description": "Senior-led commissioning strategy, readiness reviews and operational readiness consultancy for data centres and mission-critical infrastructure in Thailand and APAC.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "TH"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Thailand"
+        },
+        {
+          "@type": "Country",
+          "name": "Singapore"
+        },
+        {
+          "@type": "Country",
+          "name": "Malaysia"
+        },
+        {
+          "@type": "Place",
+          "name": "Asia-Pacific"
+        }
+      ],
+      "knowsAbout": [
+        "Data Centre Commissioning Strategy",
+        "Technical Assurance and Readiness Reviews",
+        "Design Commissionability",
+        "Commissioning Process Optimisation",
+        "Integrated Systems Testing (IST)",
+        "Operational Readiness"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="/" aria-label="Cole Opus Asia">
+        <svg width="42" height="42" viewBox="0 0 64 64" fill="none" aria-hidden="true" focusable="false">
+  <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+  <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+  <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+</svg>
+        <span>
+          <span class="brand-wordmark">COLE OPUS</span>
+          <span class="brand-sub">ASIA LTD</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="/" aria-current="page">Home</a>
+          <a class="nav-link" href="/approach/">Our Approach</a>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/commissioning-reviews/">Commissioning Reviews</a>
+          <a class="nav-link" href="/insights/">Insights</a>
+          <a class="nav-link" href="/about/">About Us</a>
+          <a class="nav-link" href="/contact/">Contact</a>
+        <!-- Reserved Integration Slot: The Commissioning Lab (unlinked until formal release approval; toggle ENABLE_COMMISSIONING_LAB in src/site_config.py) -->
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <a href="/" lang="en-GB" hreflang="en" aria-current="true">EN</a>
+          <a href="/th/" lang="th" hreflang="th">ไทย</a>
+        </div>
+        <a class="btn btn-sage btn-sm header-cta" href="/contact/">Discuss your project</a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">
+          <span>Menu</span>
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+      <div class="mobile-drawer-links">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/approach/">Our Approach</a>
+        <a href="/services/">Services</a>
+        <a href="/commissioning-reviews/">Commissioning Reviews</a>
+        <a href="/insights/">Insights</a>
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-sage" style="width:100%;" href="/contact/">Discuss your project</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section band-navy">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">COMMISSIONING STRATEGY &amp; TECHNICAL ASSURANCE · THAILAND &amp; ASIA-PACIFIC</div>
+            <h1 class="hero-h1">Readiness by design. Not by chance.</h1>
+            <p class="hero-substatement">Improving speed to market without compromising quality.</p>
+            <p class="lead">Cole Opus Asia provides senior-led commissioning strategy, technical assurance and operational readiness services for data centres and mission-critical infrastructure.</p>
+            <p class="lead mb-0">We help owners and delivery teams establish better commissioning strategies, identify risks earlier and make informed decisions throughout the project lifecycle.</p>
+            <div class="btn-row">
+              <a class="btn btn-sage" href="/contact/">Discuss your project</a>
+              <a class="btn btn-outline-light" href="/approach/">Explore our approach</a>
+            </div>
+          </div>
+          <div class="schematic-panel" aria-label="Architectural engineering commissioning schematic">
+            <div class="schematic-header">
+              <span>ARCHITECTURAL DATUM // CX-01</span>
+              <span>OPR → DESIGN → IST → RFS</span>
+            </div>
+            <svg viewBox="0 0 400 220" role="img" aria-label="Stepped architectural engineering progression from defined requirements through continuous verification to operational readiness">
+              <!-- Structural Perspective Grid -->
+              <rect x="16" y="16" width="368" height="188" fill="#111315" stroke="#363C40" stroke-width="1"/>
+              <line x1="16" y1="78" x2="384" y2="78" stroke="#363C40" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="16" y1="140" x2="384" y2="140" stroke="#363C40" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="138" y1="16" x2="138" y2="204" stroke="#363C40" stroke-width="1"/>
+              <line x1="262" y1="16" x2="262" y2="204" stroke="#363C40" stroke-width="1"/>
+              <!-- Architectural Stepped Verification Vector (Muted Brass #B49A68) -->
+              <polyline points="46,174 108,174 108,110 228,110 228,48 352,48" fill="none" stroke="#B49A68" stroke-width="2"/>
+              <circle cx="46" cy="174" r="4.5" fill="#B49A68"/>
+              <circle cx="108" cy="110" r="4.5" fill="#F2F0E9"/>
+              <circle cx="228" cy="110" r="4.5" fill="#B49A68"/>
+              <circle cx="352" cy="48" r="5" fill="#F2F0E9"/>
+              <text x="32" y="38" fill="#92999E" font-family="monospace" font-size="12">03 · VERIFIED READINESS</text>
+              <text x="32" y="100" fill="#F2F0E9" font-family="monospace" font-size="12">02 · PROGRESSIVE EVIDENCE</text>
+              <text x="32" y="194" fill="#B49A68" font-family="monospace" font-size="12">01 · OPR &amp; STRATEGY BASELINE</text>
+            </svg>
+          </div>
+        </div>
+        <div class="hero-context-strip">
+        <div class="context-item"><strong>Upstream Focus</strong><span>Strategy, design commissionability, process optimisation and stage-gate assurance.</span></div>
+        <div class="context-item"><strong>Mission-Critical Sector</strong><span>Hyperscale and colocation data centres, HV/MV power, critical cooling and integrated controls.</span></div>
+        <div class="context-item"><strong>Regional Base</strong><span>Based in Thailand — supporting Bangkok, the Eastern Seaboard, Singapore, Malaysia and APAC.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-white">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">OUR POSITION</div>
+          <h2 class="section-h2">Engineering judgement where decisions carry the greatest weight</h2>
+          <p class="lead">Most commissioning delays do not originate on the test floor. They begin months earlier — in ambiguous owner requirements, untestable system interfaces, optimistic procurement schedules and unclear acceptance criteria.</p>
+          <p class="muted mb-0">We work alongside owners, commissioning authorities, commissioning managers and delivery teams, providing specialist expertise where it can make the greatest difference. Our engagements are deliberately structured around clear objectives, technical accountability and meaningful outcomes — not headcount deployment.</p>
+        </div>
+        <div class="grid-3">
+        <div class="card-subtle">
+          <span class="font-mono text-xs" style="color:var(--coa-brass-ink-light); font-weight:500; display:block; margin-bottom:8px;">01 / ACCOUNTABILITY</span>
+          <h3 class="card-h3">Senior-led from start to finish</h3>
+          <p class="text-sm muted mb-0">Technical assessments, stakeholder challenge sessions and executive readouts are led directly by seasoned commissioning leadership rather than delegated down an unassessed pyramid.</p>
+        </div>
+        <div class="card-subtle">
+          <span class="font-mono text-xs" style="color:var(--coa-brass-ink-light); font-weight:500; display:block; margin-bottom:8px;">02 / EVIDENCE</span>
+          <h3 class="card-h3">Evidence over checkbox completion</h3>
+          <p class="text-sm muted mb-0">We distinguish clearly between verified performance, reported activity completion, missing documentation and unresolved technical risk — giving project sponsors an honest basis for decisions.</p>
+        </div>
+        <div class="card-subtle">
+          <span class="font-mono text-xs" style="color:var(--coa-brass-ink-light); font-weight:500; display:block; margin-bottom:8px;">03 / CAPABILITY</span>
+          <h3 class="card-h3">Capability rather than dependency</h3>
+          <p class="text-sm muted mb-0">Our objective is to leave client and delivery teams stronger than we found them, with clearer governance, editable registers and sharper engineering judgement.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-alabaster">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">CORE SERVICES</div>
+          <h2 class="section-h2">Focused upstream strategy, assurance and process improvement</h2>
+          <p class="lead mb-0">Structured around the decisions that govern schedule certainty, technical integrity and operational readiness.</p>
+        </div>
+        <div class="grid-3">
+        <article class="card card-accent-navy">
+          <div>
+            <span class="badge badge-navy">PRIMARY SERVICE 01 · FLAGSHIP</span>
+            <h3 class="card-h3 mt-4">Commissioning Strategy and Advisory</h3>
+            <p>Major data centre projects frequently define commissioning governance too late, inherit generic templates unsuited to phased or high-density builds, or leave critical interface responsibilities ambiguous across design, procurement and site teams.</p>
+          </div>
+          <a class="card-footer-link" href="/services/#strategy-advisory">Discuss your commissioning strategy →</a>
+        </article>
+        <article class="card card-accent-sage">
+          <div>
+            <span class="badge badge-sage">PRIMARY SERVICE 02 · STAGE-GATE ASSURANCE</span>
+            <h3 class="card-h3 mt-4">Technical Assurance and Readiness Reviews</h3>
+            <p>Approaching a design release, equipment shipment, functional test window, IST campaign or handover when internal status reports appear optimistic or lack clear traceability to verified evidence.</p>
+          </div>
+          <a class="card-footer-link" href="/services/#technical-assurance">Compare all six review packages →</a>
+        </article>
+        <article class="card card-accent-steel">
+          <div>
+            <span class="badge badge-steel">PRIMARY SERVICE 03 · WORKFLOW &amp; FLEET</span>
+            <h3 class="card-h3 mt-4">Commissioning Process Optimisation</h3>
+            <p>Multi-site and phased programmes often accumulate duplicated test sheets, inconsistent script quality, late factory evidence and heavy reporting administration that consume engineering capacity without reducing risk.</p>
+          </div>
+          <a class="card-footer-link" href="/services/#process-optimisation">Discuss process optimisation →</a>
+        </article>
+        </div>
+        <div class="card mt-6" style="flex-direction:row; flex-wrap:wrap; align-items:center; gap:20px;">
+          <div style="flex:1 1 480px;">
+            <h3 class="card-h3 mb-0">Targeted Senior Support &amp; Capability Development</h3>
+            <p class="text-sm mb-0 mt-4">Alongside our three primary offerings, we provide clearly scoped Specialist Technical Support for CxA, CxM, IST and BMS teams, together with structured Capability Development and engineering mentoring.</p>
+          </div>
+          <a class="btn btn-outline-dark btn-sm" href="/services/">View complete service hierarchy →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-white">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">CONTINUOUS COMMISSIONING WORKSTREAM</div>
+          <h2 class="section-h2">Commissioning begins well before construction finishes</h2>
+          <p class="lead mb-0">Treating commissioning as an end-of-build activity compresses risk into the most expensive weeks of a programme. Select any stage below to see how requirements establish the verification baseline, how evidence accumulates progressively across factory and site gates, and where independent readiness reviews support project decisions.</p>
+        </div>
+    <div class="lifecycle-module" data-lifecycle-module>
+      <svg class="lifecycle-spine-svg" viewBox="0 0 1095 142" role="img" aria-label="Commissioning begins well before construction finishes">
+  <line x1="65" y1="58" x2="1031" y2="58" stroke="#E5E2DA" stroke-width="4"/>
+  <line x1="65" y1="58" x2="1031" y2="58" stroke="#363C40" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M1031 104 C1031 128, 65 128, 65 104" fill="none" stroke="#B49A68" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <polygon points="65,99 60,108 70,108" fill="#B49A68"/>
+  <text x="548" y="136" text-anchor="middle" fill="#363C40" font-family="monospace" font-size="12">↻ ITERATIVE LESSONS LEARNED &amp; PHASED DELIVERY WORKSTREAMS</text>
+    <g data-svg-stage="0">
+      <circle cx="65" cy="58" r="8.5" fill="#111315" stroke="#B49A68" stroke-width="2.8"/>
+      <text x="65" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">01</text>
+      <text x="65" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">Project Definition</text>
+    </g>
+    <g data-svg-stage="1">
+      <circle cx="203" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="203" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">02</text>
+      <text x="203" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">Design</text>
+    </g>
+    <g data-svg-stage="2">
+      <circle cx="341" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="341" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">03</text>
+      <text x="341" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">Procurement</text>
+    </g>
+    <g data-svg-stage="3">
+      <circle cx="479" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="479" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">04</text>
+      <text x="479" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">Off-Site Verification</text>
+    </g>
+    <g data-svg-stage="4">
+      <circle cx="617" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="617" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">05</text>
+      <text x="617" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">Construction</text>
+    </g>
+    <g data-svg-stage="5">
+      <circle cx="755" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="755" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">06</text>
+      <text x="755" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">Functional Testing</text>
+    </g>
+    <g data-svg-stage="6">
+      <circle cx="893" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="893" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">07</text>
+      <text x="893" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">IST (Level 5)</text>
+    </g>
+    <g data-svg-stage="7">
+      <circle cx="1031" cy="58" r="6" fill="#FFFFFF" stroke="#92999E" stroke-width="1.8"/>
+      <text x="1031" y="28" text-anchor="middle" fill="#6E5931" font-family="monospace" font-size="12" font-weight="600">08</text>
+      <text x="1031" y="88" text-anchor="middle" fill="#111315" font-family="sans-serif" font-size="12" font-weight="500">Operational Readiness</text>
+    </g>
+</svg>
+      <div class="lifecycle-tabs" role="tablist" aria-label="CONTINUOUS COMMISSIONING WORKSTREAM">
+      <button type="button" class="lifecycle-tab" role="tab" id="home-lc-tab-01" aria-controls="home-lc-panel-01" aria-selected="true" tabindex="0" data-pct="14">
+        <span class="st-num">01</span>
+        <span class="st-label">Project Definition</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="home-lc-tab-02" aria-controls="home-lc-panel-02" aria-selected="false" tabindex="-1" data-pct="26">
+        <span class="st-num">02</span>
+        <span class="st-label">Design</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="home-lc-tab-03" aria-controls="home-lc-panel-03" aria-selected="false" tabindex="-1" data-pct="38">
+        <span class="st-num">03</span>
+        <span class="st-label">Procurement</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="home-lc-tab-04" aria-controls="home-lc-panel-04" aria-selected="false" tabindex="-1" data-pct="52">
+        <span class="st-num">04</span>
+        <span class="st-label">Off-Site Verification</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="home-lc-tab-05" aria-controls="home-lc-panel-05" aria-selected="false" tabindex="-1" data-pct="65">
+        <span class="st-num">05</span>
+        <span class="st-label">Construction</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="home-lc-tab-06" aria-controls="home-lc-panel-06" aria-selected="false" tabindex="-1" data-pct="78">
+        <span class="st-num">06</span>
+        <span class="st-label">Functional Testing</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="home-lc-tab-07" aria-controls="home-lc-panel-07" aria-selected="false" tabindex="-1" data-pct="90">
+        <span class="st-num">07</span>
+        <span class="st-label">IST (Level 5)</span>
+      </button>
+      <button type="button" class="lifecycle-tab" role="tab" id="home-lc-tab-08" aria-controls="home-lc-panel-08" aria-selected="false" tabindex="-1" data-pct="100">
+        <span class="st-num">08</span>
+        <span class="st-label">Operational Readiness</span>
+      </button>
+      </div>
+      <div class="lifecycle-progress-row">
+        <div class="lifecycle-progress-meta">
+          <span>Requirements Baseline: OPR → Design Intent → Testable Acceptance Criteria</span>
+          <strong class="font-mono">Progressive Verification Baseline: <span data-lifecycle-pct>14%</span></strong>
+        </div>
+        <div class="lifecycle-progress-track" aria-hidden="true">
+          <div class="lifecycle-progress-fill" data-lifecycle-fill style="width:14%;"></div>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="home-lc-panel-01" aria-labelledby="home-lc-tab-01">
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 01 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">Project Definition</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/commissioning-reviews/strategy-and-governance/">Supported by Review 01 · Strategy &amp; Governance →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Commissioning Influence</strong>
+            <p class="text-sm mb-0">Establish Owner&#x27;s Project Requirements (OPR), operational resilience targets, commissioning governance, RACI boundaries and decision gates.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Progressive Evidence Built</strong>
+            <p class="text-sm mb-0">Agreed OPR baseline, commissioning governance charter, cross-party responsibility matrix and milestone map.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Risk Addressed Early</strong>
+            <p class="text-sm mb-0">Prevents unowned interfaces between designers, main contractors, specialist vendors and independent CxA teams.</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ Supports phased power-block delivery, modular construction, overlapping workstreams and continuous lessons-learned feedback across builds.</span>
+          <strong class="font-mono">Decision Leverage: Highest</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="home-lc-panel-02" aria-labelledby="home-lc-tab-02" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 02 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">Design &amp; Commissionability</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/commissioning-reviews/design-commissionability/">Supported by Review 02 · Design Commissionability →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Commissioning Influence</strong>
+            <p class="text-sm mb-0">Interrogate schematics, isolation boundaries, operating sequences and control narratives so systems can actually be tested progressively.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Progressive Evidence Built</strong>
+            <p class="text-sm mb-0">Requirements-to-verification matrix, cross-discipline system interface schedule and closed design testability actions.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Risk Addressed Early</strong>
+            <p class="text-sm mb-0">Catches missing isolation points, absent load-bank connections and vague transfer criteria on paper rather than on site.</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ Supports phased power-block delivery, modular construction, overlapping workstreams and continuous lessons-learned feedback across builds.</span>
+          <strong class="font-mono">Decision Leverage: Very High</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="home-lc-panel-03" aria-labelledby="home-lc-tab-03" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 03 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">Procurement &amp; Supply Packaging</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/commissioning-reviews/construction-and-procurement-readiness/">Supported by Review 03 · Construction &amp; Procurement →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Commissioning Influence</strong>
+            <p class="text-sm mb-0">Embed FAT/FWT protocols, control software deliverables, calibration records and vendor witness attendance into supply contracts.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Progressive Evidence Built</strong>
+            <p class="text-sm mb-0">Supplier deliverables register, approved Inspection &amp; Test Plans (ITPs) and factory acceptance script baselines.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Risk Addressed Early</strong>
+            <p class="text-sm mb-0">Prevents switchgear, generators, chillers or modular skids arriving on site with incomplete vendor verification.</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ Supports phased power-block delivery, modular construction, overlapping workstreams and continuous lessons-learned feedback across builds.</span>
+          <strong class="font-mono">Decision Leverage: High</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="home-lc-panel-04" aria-labelledby="home-lc-tab-04" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 04 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">Off-Site Verification (FAT / FWT)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/commissioning-reviews/construction-and-procurement-readiness/">Supported by Review 03 · Off-Site Assurance →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Commissioning Influence</strong>
+            <p class="text-sm mb-0">Prove equipment operating envelopes, protection settings and communications interfaces in the factory before shipping.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Progressive Evidence Built</strong>
+            <p class="text-sm mb-0">Witnessed FAT/FWT test packs, calibrated instrument data and verified pre-shipment defect closure.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Risk Addressed Early</strong>
+            <p class="text-sm mb-0">Retires hardware and control logic faults off the site critical path before equipment enters the data hall.</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ Supports phased power-block delivery, modular construction, overlapping workstreams and continuous lessons-learned feedback across builds.</span>
+          <strong class="font-mono">Decision Leverage: High</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="home-lc-panel-05" aria-labelledby="home-lc-tab-05" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 05 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">Construction &amp; Pre-Commissioning</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/commissioning-reviews/functional-test-readiness/">Supported by Review 03 &amp; Review 04 →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Commissioning Influence</strong>
+            <p class="text-sm mb-0">Align physical completion around testable system boundaries rather than room-only handovers; verify flushing, torqueing and SAT prerequisites.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Progressive Evidence Built</strong>
+            <p class="text-sm mb-0">System-scoped QA/QC turnover packs, energisation safety clearances and verified static pre-commissioning records.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Risk Addressed Early</strong>
+            <p class="text-sm mb-0">Prevents premature mobilisation of testing teams onto incomplete or un-isolated systems.</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ Supports phased power-block delivery, modular construction, overlapping workstreams and continuous lessons-learned feedback across builds.</span>
+          <strong class="font-mono">Decision Leverage: Stage-Gate Control</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="home-lc-panel-06" aria-labelledby="home-lc-tab-06" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 06 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">Functional Performance Testing (L4)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/commissioning-reviews/functional-test-readiness/">Supported by Review 04 · Functional Test Readiness →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Commissioning Influence</strong>
+            <p class="text-sm mb-0">Verify standalone electrical, mechanical, BMS/EPMS, fire and security systems against quantitative acceptance thresholds under load.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Progressive Evidence Built</strong>
+            <p class="text-sm mb-0">Confirmed L4 entry readiness, executed functional scripts, BMS trend logs and calibrated performance data.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Risk Addressed Early</strong>
+            <p class="text-sm mb-0">Stops unready test runs that invalidate results or carry unresolved control instabilities into IST.</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ Supports phased power-block delivery, modular construction, overlapping workstreams and continuous lessons-learned feedback across builds.</span>
+          <strong class="font-mono">Decision Leverage: System Proof</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="home-lc-panel-07" aria-labelledby="home-lc-tab-07" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 07 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">Integrated Systems Testing (IST)</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/commissioning-reviews/ist-readiness/">Supported by Review 05 · IST Readiness →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Commissioning Influence</strong>
+            <p class="text-sm mb-0">Demonstrate multi-system resilience across normal, concurrent maintenance, utility blackout (black-building) and cooling/controls failure scenarios.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Progressive Evidence Built</strong>
+            <p class="text-sm mb-0">Scenario coverage matrix, validated cross-system failure/recovery telemetry and independent IST readiness readout.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Risk Addressed Early</strong>
+            <p class="text-sm mb-0">Exposes state-latching faults, alarm floods and ride-through timing gaps across power, cooling and controls.</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ Supports phased power-block delivery, modular construction, overlapping workstreams and continuous lessons-learned feedback across builds.</span>
+          <strong class="font-mono">Decision Leverage: Resilience Proof</strong>
+        </div>
+      </div>
+      <div class="lifecycle-detail-panel" role="tabpanel" id="home-lc-panel-08" aria-labelledby="home-lc-tab-08" hidden>
+        <div class="lifecycle-detail-top">
+          <div>
+            <span class="badge badge-steel">STAGE 08 / 08</span>
+            <h3 class="card-h3 mt-4 mb-0">Handover &amp; Operational Readiness</h3>
+          </div>
+          <a class="badge badge-navy" style="text-decoration:none;" href="/commissioning-reviews/handover-and-operational-readiness/">Supported by Review 06 · Handover &amp; Operations →</a>
+        </div>
+        <div class="grid-3">
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Commissioning Influence</strong>
+            <p class="text-sm mb-0">Confirm traceable acceptance evidence, SOPs/EOPs, operator training, maintenance readiness and explicit ownership of any residual risks.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Progressive Evidence Built</strong>
+            <p class="text-sm mb-0">Handover evidence matrix, ranked residual risk register, O&amp;M asset alignment and executive handover recommendation.</p>
+          </div>
+          <div>
+            <strong class="text-xs font-mono" style="color:var(--coa-brass-ink-light); display:block; margin-bottom:6px;">Risk Addressed Early</strong>
+            <p class="text-sm mb-0">Separates missing paperwork from demonstrated defects — supporting a confident Ready for Service decision.</p>
+          </div>
+        </div>
+        <div class="lifecycle-loop-note">
+          <span>↻ Supports phased power-block delivery, modular construction, overlapping workstreams and continuous lessons-learned feedback across builds.</span>
+          <strong class="font-mono">Outcome: Verified Readiness</strong>
+        </div>
+      </div>
+    </div>
+      </div>
+    </section>
+
+    <section class="section band-alabaster">
+      <div class="container">
+        <div class="section-header-split">
+          <div style="max-width:680px;">
+            <div class="eyebrow">DEFINED MILESTONE ENGAGEMENTS</div>
+            <h2 class="section-h2">Six Commissioning Readiness Reviews</h2>
+            <p class="lead mb-0">Clients do not need to re-procure an entire commissioning programme to gain independent senior assurance. Select any review below to inspect the decision it supports and principal deliverables.</p>
+          </div>
+          <a class="btn btn-outline-dark btn-sm" href="/commissioning-reviews/">Compare all six reviews in detail →</a>
+        </div>
+      <div class="review-explorer" data-review-explorer>
+        <div class="review-selector-list" role="tablist" aria-label="Commissioning Review Packages">
+        <button type="button" class="review-sel-btn" role="tab" id="home-rv-rtab-01" aria-controls="home-rv-rpanel-01" aria-selected="true" tabindex="0">
+          <span><span class="review-sel-code">01</span>Strategy and Governance</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="review-sel-btn" role="tab" id="home-rv-rtab-02" aria-controls="home-rv-rpanel-02" aria-selected="false" tabindex="-1">
+          <span><span class="review-sel-code">02</span>Design Commissionability</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="review-sel-btn" role="tab" id="home-rv-rtab-03" aria-controls="home-rv-rpanel-03" aria-selected="false" tabindex="-1">
+          <span><span class="review-sel-code">03</span>Construction and Procurement Readiness</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="review-sel-btn" role="tab" id="home-rv-rtab-04" aria-controls="home-rv-rpanel-04" aria-selected="false" tabindex="-1">
+          <span><span class="review-sel-code">04</span>Functional Test Readiness</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="review-sel-btn" role="tab" id="home-rv-rtab-05" aria-controls="home-rv-rpanel-05" aria-selected="false" tabindex="-1">
+          <span><span class="review-sel-code">05</span>Integrated Systems Test Readiness</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="review-sel-btn" role="tab" id="home-rv-rtab-06" aria-controls="home-rv-rpanel-06" aria-selected="false" tabindex="-1">
+          <span><span class="review-sel-code">06</span>Handover and Operational Readiness</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        </div>
+        <div>
+        <div class="card" role="tabpanel" id="home-rv-rpanel-01" aria-labelledby="home-rv-rtab-01">
+          <div>
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; align-items:center; padding-bottom:14px; margin-bottom:16px; border-bottom:1px solid var(--coa-border-light);">
+              <span class="badge badge-navy">REVIEW 01</span>
+              <span class="text-xs font-mono muted">Project initiation or programme reset</span>
+            </div>
+            <h3 class="card-h3">Review 01 — Strategy and Governance Review</h3>
+            <p style="color:var(--coa-brass-ink-light); font-weight:500;">“Is there an agreed, workable commissioning strategy with clear responsibilities and decision gates?”</p>
+            <div class="grid-2 mt-4">
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Decision Supported</strong>
+                <p class="text-sm mb-0">A confirmed commissioning strategy baseline, defined organisational ownership and an agreed priority action plan.</p>
+              </div>
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Principal Deliverables</strong>
+                <p class="text-sm mb-0">Strategy gap report · Responsibility and interface matrix · Milestone and evidence map · Priority action plan</p>
+              </div>
+            </div>
+            <div class="boundary-box mt-4">
+              <strong>Scope &amp; Authority Boundary:</strong> Authoring a complete from-scratch commissioning plan, detailed resource scheduling and ongoing commissioning management are excluded from this review and can be commissioned separately.
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-navy btn-sm" href="/commissioning-reviews/strategy-and-governance/">Full scope →</a>
+            <a class="btn btn-outline-dark btn-sm" href="/contact/?review=01">Request Proposal for Review 01</a>
+          </div>
+        </div>
+        <div class="card" role="tabpanel" id="home-rv-rpanel-02" aria-labelledby="home-rv-rtab-02" hidden>
+          <div>
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; align-items:center; padding-bottom:14px; margin-bottom:16px; border-bottom:1px solid var(--coa-border-light);">
+              <span class="badge badge-navy">REVIEW 02</span>
+              <span class="text-xs font-mono muted">Design development or pre-procurement</span>
+            </div>
+            <h3 class="card-h3">Review 02 — Design Commissionability Review</h3>
+            <p style="color:var(--coa-brass-ink-light); font-weight:500;">“Can the proposed systems be tested and their intended performance demonstrated against agreed requirements?”</p>
+            <div class="grid-2 mt-4">
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Decision Supported</strong>
+                <p class="text-sm mb-0">An evidence-based view of whether the reviewed design sample is testable, isolatable and sufficiently defined for commissioning planning.</p>
+              </div>
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Principal Deliverables</strong>
+                <p class="text-sm mb-0">Commissionability review register · Requirements and verification matrix · System interface schedule · Design decision brief</p>
+              </div>
+            </div>
+            <div class="boundary-box mt-4">
+              <strong>Scope &amp; Authority Boundary:</strong> This is a targeted commissionability and operability review, not a comprehensive design code check, calculation check or Engineer of Record (EoR) service. Appointed designers retain full design responsibility.
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-navy btn-sm" href="/commissioning-reviews/design-commissionability/">Full scope →</a>
+            <a class="btn btn-outline-dark btn-sm" href="/contact/?review=02">Request Proposal for Review 02</a>
+          </div>
+        </div>
+        <div class="card" role="tabpanel" id="home-rv-rpanel-03" aria-labelledby="home-rv-rtab-03" hidden>
+          <div>
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; align-items:center; padding-bottom:14px; margin-bottom:16px; border-bottom:1px solid var(--coa-border-light);">
+              <span class="badge badge-navy">REVIEW 03</span>
+              <span class="text-xs font-mono muted">Pre-equipment release or construction-to-Cx transition</span>
+            </div>
+            <h3 class="card-h3">Review 03 — Construction and Procurement Readiness Review</h3>
+            <p style="color:var(--coa-brass-ink-light); font-weight:500;">“Are the procurement, installation and programme prerequisites for commissioning understood and achievable?”</p>
+            <div class="grid-2 mt-4">
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Decision Supported</strong>
+                <p class="text-sm mb-0">A clear statement of which procurement, supplier and construction prerequisites are substantiated by evidence and which remain unresolved.</p>
+              </div>
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Principal Deliverables</strong>
+                <p class="text-sm mb-0">Commissioning readiness matrix · Supplier deliverables register · Milestone dependency review · Recovery and escalation brief</p>
+              </div>
+            </div>
+            <div class="boundary-box mt-4">
+              <strong>Scope &amp; Authority Boundary:</strong> This review does not certify physical installation completion, inspect every asset or replace contractor QA/QC inspections. Detailed programme recovery management is a separate scope.
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-navy btn-sm" href="/commissioning-reviews/construction-and-procurement-readiness/">Full scope →</a>
+            <a class="btn btn-outline-dark btn-sm" href="/contact/?review=03">Request Proposal for Review 03</a>
+          </div>
+        </div>
+        <div class="card" role="tabpanel" id="home-rv-rpanel-04" aria-labelledby="home-rv-rtab-04" hidden>
+          <div>
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; align-items:center; padding-bottom:14px; margin-bottom:16px; border-bottom:1px solid var(--coa-border-light);">
+              <span class="badge badge-navy">REVIEW 04</span>
+              <span class="text-xs font-mono muted">Before functional testing (L4) campaign</span>
+            </div>
+            <h3 class="card-h3">Review 04 — Functional Test Readiness Review</h3>
+            <p style="color:var(--coa-brass-ink-light); font-weight:500;">“Does the available evidence support starting the selected functional tests?”</p>
+            <div class="grid-2 mt-4">
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Decision Supported</strong>
+                <p class="text-sm mb-0">A documented technical recommendation on readiness for the defined functional testing scope, with explicit hold points and unresolved conditions stated.</p>
+              </div>
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Principal Deliverables</strong>
+                <p class="text-sm mb-0">Functional test readiness assessment · Test script review register · Evidence completeness matrix · Readiness action brief</p>
+              </div>
+            </div>
+            <div class="boundary-box mt-4">
+              <strong>Scope &amp; Authority Boundary:</strong> Physical test execution, energisation authority, Lockout/Tagout (LOTO), permit-to-work control and safety sign-off remain strictly with the appointed parties. Reviewing documentation does not authorise live testing.
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-navy btn-sm" href="/commissioning-reviews/functional-test-readiness/">Full scope →</a>
+            <a class="btn btn-outline-dark btn-sm" href="/contact/?review=04">Request Proposal for Review 04</a>
+          </div>
+        </div>
+        <div class="card" role="tabpanel" id="home-rv-rpanel-05" aria-labelledby="home-rv-rtab-05" hidden>
+          <div>
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; align-items:center; padding-bottom:14px; margin-bottom:16px; border-bottom:1px solid var(--coa-border-light);">
+              <span class="badge badge-navy">REVIEW 05</span>
+              <span class="text-xs font-mono muted">Before IST (L5) campaign or strategy revision</span>
+            </div>
+            <h3 class="card-h3">Review 05 — Integrated Systems Test (IST) Readiness Review</h3>
+            <p style="color:var(--coa-brass-ink-light); font-weight:500;">“Are the systems, scenarios, interfaces and supporting evidence ready for the proposed integrated tests?”</p>
+            <div class="grid-2 mt-4">
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Decision Supported</strong>
+                <p class="text-sm mb-0">A traceable readiness recommendation (Ready, Ready subject to stated conditions, Not ready, or Not assessable) for the proposed IST campaign.</p>
+              </div>
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Principal Deliverables</strong>
+                <p class="text-sm mb-0">IST readiness report · Scenario coverage matrix · Interface and prerequisite register · Management decision brief</p>
+              </div>
+            </div>
+            <div class="boundary-box mt-4">
+              <strong>Scope &amp; Authority Boundary:</strong> Full IST script authoring, live IST direction, witnessing and result sign-off are optional separate services where independence permits. Project authorities approve execution and operating risk.
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-navy btn-sm" href="/commissioning-reviews/ist-readiness/">Full scope →</a>
+            <a class="btn btn-outline-dark btn-sm" href="/contact/?review=05">Request Proposal for Review 05</a>
+          </div>
+        </div>
+        <div class="card" role="tabpanel" id="home-rv-rpanel-06" aria-labelledby="home-rv-rtab-06" hidden>
+          <div>
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; align-items:center; padding-bottom:14px; margin-bottom:16px; border-bottom:1px solid var(--coa-border-light);">
+              <span class="badge badge-navy">REVIEW 06</span>
+              <span class="text-xs font-mono muted">Before phased handover, RFS or operations transfer</span>
+            </div>
+            <h3 class="card-h3">Review 06 — Handover and Operational Readiness Review</h3>
+            <p style="color:var(--coa-brass-ink-light); font-weight:500;">“Does the evidence support the proposed handover, and are residual risks visible and owned?”</p>
+            <div class="grid-2 mt-4">
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Decision Supported</strong>
+                <p class="text-sm mb-0">A documented, transparent basis for the client&#x27;s handover decision and a practical route to closing outstanding items.</p>
+              </div>
+              <div class="card-subtle" style="padding:16px;">
+                <strong class="text-xs font-mono" style="display:block; margin-bottom:6px; color:var(--coa-carbon-black);">Principal Deliverables</strong>
+                <p class="text-sm mb-0">Handover evidence matrix · Residual risk and defects register · Operational readiness gap assessment · Handover recommendation</p>
+              </div>
+            </div>
+            <div class="boundary-box mt-4">
+              <strong>Scope &amp; Authority Boundary:</strong> This review is not a statutory completion certificate, contractual Taking-Over Certificate or operational performance guarantee. The client and appointed authorities retain formal acceptance responsibilities.
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-navy btn-sm" href="/commissioning-reviews/handover-and-operational-readiness/">Full scope →</a>
+            <a class="btn btn-outline-dark btn-sm" href="/contact/?review=06">Request Proposal for Review 06</a>
+          </div>
+        </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section band-navy-mid">
+      <div class="container" style="max-width:920px;">
+        <div class="eyebrow">OUR ETHOS</div>
+        <h2 class="section-h2">We exist to deliver work properly.</h2>
+        <p class="lead">Data centres succeed because disciplined engineers do the unglamorous things properly — defining clear acceptance criteria, checking interfaces before energisation, raising uncomfortable truths early and following up until issues are genuinely closed. We believe consistency beats brilliance when brilliance cannot be relied upon.</p>
+        <div class="mission-quote-box">
+          <p><strong>No politics. No heroes. No shortcuts. Just good people doing good work properly.</strong></p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-outline-light btn-sm" href="/about/#mission">Read our mission and values →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-white">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <div class="eyebrow">INSIGHTS &amp; PERSPECTIVES</div>
+            <h2 class="section-h2 mb-0">Practical thinking on commissioning and operational readiness</h2>
+          </div>
+          <a class="btn btn-outline-dark btn-sm" href="/insights/">View all nine perspectives →</a>
+        </div>
+        <div class="grid-3">
+        <article class="card">
+          <div>
+            <span class="badge badge-steel">Governance &amp; Assurance</span>
+            <h3 class="card-h3 mt-4">Why Completion Is Not Readiness</h3>
+            <p>Why a 98% completed checklist count still leaves project sponsors blind to operational risk — and how stage-gate reporting shifts when framed around verified system capability and decision evidence.</p>
+          </div>
+          <a class="card-footer-link" href="/insights/">View all nine perspectives →</a>
+        </article>
+        <article class="card">
+          <div>
+            <span class="badge badge-steel">Programme Strategy</span>
+            <h3 class="card-h3 mt-4">Commissioning Strategy as a Speed-to-Market Enabler</h3>
+            <p>How early commissioning architecture protects delivery dates through progressive power-block boundaries, cleaner vendor prerequisites and reduced late-stage rework — without cutting essential tests.</p>
+          </div>
+          <a class="card-footer-link" href="/insights/">View all nine perspectives →</a>
+        </article>
+        <article class="card">
+          <div>
+            <span class="badge badge-steel">Engineering Practice</span>
+            <h3 class="card-h3 mt-4">The Limitations of Relying on Checklists</h3>
+            <p>Checklists prevent routine omissions, but they cannot anticipate cross-system interactions or poorly written pass criteria. Effective assurance pairs structured scripts with first-principles curiosity.</p>
+          </div>
+          <a class="card-footer-link" href="/insights/">View all nine perspectives →</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-alabaster">
+      <div class="container">
+        <div class="card">
+          <div class="eyebrow">SENIOR LEADERSHIP</div>
+          <h2 class="section-h2">Led by practical hyperscale and mission-critical experience</h2>
+          <p class="lead">Cole Opus Asia was founded by Leo Cole, a commissioning and engineering specialist with more than 25 years of experience delivering complex engineering projects, including over 14 years supporting major hyperscale data centre programmes across Europe and Asia-Pacific. Permanently based in Thailand, Leo leads COA&#x27;s strategic advisory and technical assurance engagements personally.</p>
+          <p class="text-xs muted">Note: Career experience prior to establishing Cole Opus Asia was gained in senior leadership roles with international consultancies and client programmes, distinct from contracts delivered directly by Cole Opus Asia Co., Ltd.</p>
+          <div class="btn-row">
+            <a class="btn btn-outline-dark btn-sm" href="/about/#leadership">About Cole Opus Asia →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-navy">
+      <div class="container" style="max-width:880px;">
+        <div class="eyebrow">START WITH ONE UNANSWERED QUESTION</div>
+        <h2 class="section-h2">Approaching a critical project decision or commissioning milestone?</h2>
+        <p class="lead">Whether establishing the commissioning strategy for a new campus in Thailand&#x27;s Eastern Seaboard, reviewing design testability, or assessing readiness ahead of IST, you can start a straightforward technical discussion by email without committing to a wider appointment.</p>
+        <div class="btn-row">
+          <a class="btn btn-sage" href="/contact/">Discuss your upcoming milestone</a>
+          <a class="btn btn-outline-light" href="mailto:info@coleopusasia.com">info@coleopusasia.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-lockup" href="/">
+            <svg width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true" focusable="false">
+  <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+  <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+  <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+</svg>
+            <span>
+              <span class="brand-wordmark">COLE OPUS</span>
+              <span class="brand-sub">ASIA LTD</span>
+            </span>
+          </a>
+          <p class="text-sm mt-4" style="color:var(--coa-warm-ivory); max-width:44ch;">Senior-led commissioning strategy, technical assurance and operational readiness for data centres and mission-critical infrastructure.</p>
+          <p class="text-xs font-mono mt-4" style="color:var(--coa-muted-brass);">Strategy first. Evidence throughout. Readiness as the outcome.</p>
+          <p class="text-xs mt-4" style="color:var(--coa-steel-grey);">Based in Thailand — supporting projects in Bangkok, the Eastern Seaboard, Singapore, Malaysia and wider Asia-Pacific.</p>
+          <p class="text-sm mt-4"><a href="mailto:info@coleopusasia.com" style="color:var(--coa-warm-ivory); font-weight:600;">info@coleopusasia.com</a></p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/approach/">Our Approach</a></li>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/commissioning-reviews/">Commissioning Reviews</a></li>
+            <li><a href="/insights/">Insights</a></li>
+            <li><a href="/about/">About Us</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/privacy/">Privacy Notice (PDPA)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Readiness Reviews</h2>
+          <ul class="footer-links">
+            <li><a href="/commissioning-reviews/strategy-and-governance/">01 · Strategy and Governance</a></li>
+            <li><a href="/commissioning-reviews/design-commissionability/">02 · Design Commissionability</a></li>
+            <li><a href="/commissioning-reviews/construction-and-procurement-readiness/">03 · Construction and Procurement Readiness</a></li>
+            <li><a href="/commissioning-reviews/functional-test-readiness/">04 · Functional Test Readiness</a></li>
+            <li><a href="/commissioning-reviews/ist-readiness/">05 · Integrated Systems Test Readiness</a></li>
+            <li><a href="/commissioning-reviews/handover-and-operational-readiness/">06 · Handover and Operational Readiness</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Cole Opus Asia Co., Ltd. All rights reserved.</span>
+        <span><a href="/privacy/" style="color:var(--coa-warm-ivory);">Privacy Notice (PDPA)</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

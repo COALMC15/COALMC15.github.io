@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review 05: การทบทวนความพร้อมก่อนทำ IST (Integrated Systems Testing) | Cole Opus Asia</title>
+  <meta name="description" content="บริการประเมินความพร้อมก่อนทำ Level 5 IST ตรวจสอบความครอบคลุมของ Failure Scenarios รอยต่อระบบ และหลักฐานจากขั้น L4">
+  <link rel="canonical" href="https://coleopusasia.com/th/commissioning-reviews/ist-readiness/">
+  <link rel="alternate" hreflang="en" href="https://coleopusasia.com/commissioning-reviews/ist-readiness/">
+  <link rel="alternate" hreflang="th" href="https://coleopusasia.com/th/commissioning-reviews/ist-readiness/">
+  <link rel="alternate" hreflang="x-default" href="https://coleopusasia.com/commissioning-reviews/ist-readiness/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cole Opus Asia">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:title" content="Review 05: การทบทวนความพร้อมก่อนทำ IST (Integrated Systems Testing) | Cole Opus Asia">
+  <meta property="og:description" content="บริการประเมินความพร้อมก่อนทำ Level 5 IST ตรวจสอบความครอบคลุมของ Failure Scenarios รอยต่อระบบ และหลักฐานจากขั้น L4">
+  <meta property="og:url" content="https://coleopusasia.com/th/commissioning-reviews/ist-readiness/">
+  <meta property="og:image" content="https://coleopusasia.com/assets/images/og-card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://coleopusasia.com/#organization",
+      "name": "Cole Opus Asia Co., Ltd.",
+      "alternateName": "Cole Opus Asia",
+      "url": "https://coleopusasia.com",
+      "email": "info@coleopusasia.com",
+      "description": "บริการที่ปรึกษาระดับอาวุโสด้านกลยุทธ์ Commissioning การทบทวนความพร้อมทางเทคนิค และ Operational Readiness สำหรับดาต้าเซ็นเตอร์ในประเทศไทยและเอเชียแปซิฟิก",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "TH"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Thailand"
+        },
+        {
+          "@type": "Country",
+          "name": "Singapore"
+        },
+        {
+          "@type": "Country",
+          "name": "Malaysia"
+        },
+        {
+          "@type": "Place",
+          "name": "Asia-Pacific"
+        }
+      ],
+      "knowsAbout": [
+        "Data Centre Commissioning Strategy",
+        "Technical Assurance and Readiness Reviews",
+        "Design Commissionability",
+        "Commissioning Process Optimisation",
+        "Integrated Systems Testing (IST)",
+        "Operational Readiness"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://coleopusasia.com/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "แพ็กเกจทบทวนความพร้อม",
+          "item": "https://coleopusasia.com/th/commissioning-reviews/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Review 05",
+          "item": "https://coleopusasia.com/th/commissioning-reviews/ist-readiness/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Review 05 — การทบทวนความพร้อมก่อนการทดสอบระบบแบบบูรณาการ (IST / Level 5)",
+      "description": "บริการประเมินความพร้อมก่อนทำ Level 5 IST ตรวจสอบความครอบคลุมของ Failure Scenarios รอยต่อระบบ และหลักฐานจากขั้น L4",
+      "provider": {
+        "@id": "https://coleopusasia.com/#organization"
+      },
+      "serviceType": "Commissioning Readiness Review"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
+  <div class="thai-review-banner" role="note">
+    <div class="container">
+      <strong>Governance Note:</strong> หมายเหตุด้านคุณภาพเนื้อหา: เนื้อหาภาษาไทยฉบับนี้อยู่ระหว่างขั้นตอนการตรวจทานโดยผู้เชี่ยวชาญด้านวิศวกรรมเจ้าของภาษา ก่อนเผยแพร่จริง (Subject to final native Thai review)
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="/th/" aria-label="Cole Opus Asia">
+        <svg width="42" height="42" viewBox="0 0 64 64" fill="none" aria-hidden="true" focusable="false">
+  <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+  <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+  <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+</svg>
+        <span>
+          <span class="brand-wordmark">COLE OPUS</span>
+          <span class="brand-sub">ASIA LTD</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="/th/">หน้าแรก</a>
+          <a class="nav-link" href="/th/approach/">แนวคิดการทำงาน</a>
+          <a class="nav-link" href="/th/services/">บริการของเรา</a>
+          <a class="nav-link" href="/th/commissioning-reviews/" aria-current="page">แพ็กเกจทบทวนความพร้อม</a>
+          <a class="nav-link" href="/th/insights/">บทความทางเทคนิค</a>
+          <a class="nav-link" href="/th/about/">เกี่ยวกับเรา</a>
+          <a class="nav-link" href="/th/contact/">ติดต่อเรา</a>
+        <!-- Reserved Integration Slot: The Commissioning Lab (unlinked until formal release approval; toggle ENABLE_COMMISSIONING_LAB in src/site_config.py) -->
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <a href="/commissioning-reviews/ist-readiness/" lang="en-GB" hreflang="en">EN</a>
+          <a href="/th/commissioning-reviews/ist-readiness/" lang="th" hreflang="th" aria-current="true">ไทย</a>
+        </div>
+        <a class="btn btn-sage btn-sm header-cta" href="/th/contact/">ปรึกษาโครงการของคุณ</a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">
+          <span>เมนู</span>
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+      <div class="mobile-drawer-links">
+        <a href="/th/">หน้าแรก</a>
+        <a href="/th/approach/">แนวคิดการทำงาน</a>
+        <a href="/th/services/">บริการของเรา</a>
+        <a href="/th/commissioning-reviews/" aria-current="page">แพ็กเกจทบทวนความพร้อม</a>
+        <a href="/th/insights/">บทความทางเทคนิค</a>
+        <a href="/th/about/">เกี่ยวกับเรา</a>
+        <a href="/th/contact/">ติดต่อเรา</a>
+      </div>
+      <a class="btn btn-sage" style="width:100%;" href="/th/contact/">ปรึกษาโครงการของคุณ</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section band-navy">
+      <div class="container">
+        <ol class="breadcrumbs"><li><a href="/th/">หน้าแรก</a> <span aria-hidden="true">/</span></li><li><a href="/th/commissioning-reviews/">แพ็กเกจทบทวนความพร้อม</a> <span aria-hidden="true">/</span></li><li aria-current="page">Review 05</li></ol>
+        <div class="eyebrow">REVIEW 05 OF 06 · STAGE-GATE TECHNICAL ASSURANCE</div>
+        <h1 class="page-h1">Review 05 — การทบทวนความพร้อมก่อนการทดสอบระบบแบบบูรณาการ (IST / Level 5)</h1>
+        <p class="hero-substatement">“ระบบหลัก สถานการณ์จำลอง รอยต่อระหว่างระบบ และหลักฐานสนับสนุน มีความพร้อมสำหรับการทำ IST ตามแผนหรือไม่?”</p>
+        <div class="btn-row">
+          <a class="btn btn-sage" href="/th/contact/?review=05">ขอข้อเสนอสำหรับแพ็กเกจ 05</a>
+          <a class="btn btn-outline-light" href="/th/commissioning-reviews/">← กลับไปหน้าภาพรวมทั้ง 6 แพ็กเกจ</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-white">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card-subtle">
+            <strong class="text-xs font-mono" style="display:block; margin-bottom:8px; color:var(--coa-carbon-black);">ช่วงเวลาที่ควรใช้บริการ</strong>
+            <p class="mb-0">ก่อนเริ่มแคมเปญ Integrated Systems Testing (IST / Black-Building) หรือเมื่อมีการปรับเปลี่ยนกลยุทธ์การทดสอบบูรณาการ</p>
+          </div>
+          <div class="card-subtle">
+            <strong class="text-xs font-mono" style="display:block; margin-bottom:8px; color:var(--coa-carbon-black);">การตัดสินใจที่ได้รับการสนับสนุน</strong>
+            <p class="mb-0">ข้อเสนอแนะความพร้อมที่ตรวจสอบย้อนกลับได้ (พร้อม / พร้อมภายใต้เงื่อนไขที่ระบุ / ยังไม่พร้อม / ไม่สามารถประเมินได้จากหลักฐานที่มี) สำหรับการตัดสินใจเข้าสู่ขั้น IST</p>
+          </div>
+          <div class="card-subtle">
+            <strong class="text-xs font-mono" style="display:block; margin-bottom:8px; color:var(--coa-carbon-black);">ข้อมูลและเอกสารที่ต้องใช้</strong>
+            <p class="mb-0">แผนแม่บทและสคริปต์ IST ข้อกำหนดด้านความมั่นคงและการตอบสนองต่อความล้มเหลว ผล Functional Testing (L4) ลำดับการควบคุม BMS/EPMS รายการ Defect คงค้าง ข้อจำกัดการเดินระบบ และผังทีมทดสอบ</p>
+          </div>
+          <div class="card-subtle">
+            <strong class="text-xs font-mono" style="display:block; margin-bottom:8px; color:var(--coa-carbon-black);">ขอบเขตสิ่งที่เราตรวจสอบ</strong>
+            <p class="mb-0">เราประเมินสถานการณ์จำลอง (Scenarios) เทียบกับข้อกำหนดสภาวะปกติและสภาวะล้มเหลว ตรวจสอบหลักฐานปิดงาน L4 ความเชื่อมโยงข้ามระบบ การจัดทีมสังเกตการณ์ การเก็บข้อมูล เกณฑ์สั่งหยุดฉุกเฉิน (Abort Criteria) และแผนกู้คืนระบบสู่สภาวะปกติ</p>
+          </div>
+        </div>
+
+        <div class="mt-8">
+          <h2 class="section-h2">เอกสารผลลัพธ์หลัก (Deliverables)</h2>
+          <div class="grid-2 mt-4">
+          <div class="deliverable-item">
+            <strong>รายงานความพร้อมด้าน IST (IST Readiness Report)</strong>
+            <p>ข้อสรุปสถานะความพร้อมตามขอบเขตที่กำหนด พร้อมเงื่อนไข ข้อจำกัด และประเด็นความเสี่ยงอย่างตรงไปตรงมา</p>
+          </div>
+          <div class="deliverable-item">
+            <strong>ตารางความครอบคลุมของสถานการณ์ทดสอบ (Scenario Coverage Matrix)</strong>
+            <p>จับคู่ข้อกำหนดและโหมดการทำงานเข้ากับสคริปต์ IST เพื่อให้เห็นช่องว่างหรือกรณีที่ยังไม่ได้ครอบคลุม</p>
+          </div>
+          <div class="deliverable-item">
+            <strong>ทะเบียนรอยต่อและเงื่อนไขคงค้าง (Interface &amp; Prerequisite Register)</strong>
+            <p>รายการพึ่งพาระหว่างระบบ ข้อบกพร่องค้างจาก L4 การ Override ชั่วคราว และช่องว่างข้อมูลที่กระทบความถูกต้องของ IST</p>
+          </div>
+          <div class="deliverable-item">
+            <strong>บทสรุปเพื่อการตัดสินใจของผู้บริหาร (Management Decision Brief)</strong>
+            <p>เงื่อนไขสำคัญที่ต้องปิด บทบาทผู้รับผิดชอบ และหลักฐานที่ต้องใช้ประกอบการตัดสินใจเดินหน้า</p>
+          </div>
+          </div>
+        </div>
+
+        <div class="boundary-box mt-8">
+          <strong>ขอบเขตงานและอำนาจความรับผิดชอบ:</strong> การเขียนสคริปต์ IST ทั้งหมด การทำหน้าที่ควบคุมการทดสอบสดหน้างาน การร่วมเป็นพยานรับรอง และการตรวจรับผลลัพธ์ สามารถตกลงขอบเขตแยกต่างหากได้ โดยผู้มีอำนาจของโครงการเป็นผู้พิจารณาอนุมัติการทดสอบและความเสี่ยงในการเดินระบบ
+        </div>
+
+        <div class="btn-row mt-8" style="justify-content:space-between;">
+          <a class="btn btn-navy" href="/th/contact/?review=05">ขอข้อเสนอสำหรับแพ็กเกจ 05 →</a>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a class="btn btn-outline-dark btn-sm" href="/th/commissioning-reviews/functional-test-readiness/">← Review 04: ความพร้อมก่อนการทดสอบสมรรถนะระบบ (Functional Test Readiness)</a> <a class="btn btn-outline-dark btn-sm" href="/th/commissioning-reviews/handover-and-operational-readiness/">Review 06: ความพร้อมก่อนส่งมอบและเดินระบบจริง (Handover &amp; Operational Readiness) →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-lockup" href="/th/">
+            <svg width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true" focusable="false">
+  <path d="M47.8 15.2 A23.5 23.5 0 1 0 47.8 48.8 A20.8 22.2 0 1 1 47.8 15.2 Z" fill="#B49A68"/>
+  <path d="M31.2 19.2 A13.2 13.2 0 1 0 31.2 44.8 L31.2 19.2 Z M29.2 21.6 L29.2 42.4 A10.5 10.8 0 1 1 29.2 21.6 Z" fill="#B49A68" fill-rule="evenodd"/>
+  <path d="M33.6 19.2 A13.2 13.2 0 1 1 33.6 44.8 L33.6 42.4 A10.4 10.8 0 1 0 33.6 21.6 Z" fill="#B49A68"/>
+</svg>
+            <span>
+              <span class="brand-wordmark">COLE OPUS</span>
+              <span class="brand-sub">ASIA LTD</span>
+            </span>
+          </a>
+          <p class="text-sm mt-4" style="color:var(--coa-warm-ivory); max-width:44ch;">ที่ปรึกษาระดับอาวุโสด้านกลยุทธ์ Commissioning การสอบทานความพร้อมทางเทคนิค (Technical Assurance) และการเตรียมความพร้อมสู่การเดินระบบจริง (Operational Readiness) สำหรับดาต้าเซ็นเตอร์และโครงสร้างพื้นฐานสำคัญ</p>
+          <p class="text-xs font-mono mt-4" style="color:var(--coa-muted-brass);">เริ่มด้วยกลยุทธ์ ยึดมั่นในหลักฐาน มุ่งสู่ความพร้อมใช้งานจริง</p>
+          <p class="text-xs mt-4" style="color:var(--coa-steel-grey);">ตั้งอยู่ในประเทศไทย — สนับสนุนโครงการในกรุงเทพฯ พื้นที่เขตพัฒนาพิเศษภาคตะวันออก (EEC) สิงคโปร์ มาเลเซีย และภูมิภาคเอเชียแปซิฟิก</p>
+          <p class="text-sm mt-4"><a href="mailto:info@coleopusasia.com" style="color:var(--coa-warm-ivory); font-weight:600;">info@coleopusasia.com</a></p>
+        </div>
+        <div>
+          <h2 class="footer-heading">เมนูหลัก</h2>
+          <ul class="footer-links">
+            <li><a href="/th/">หน้าแรก</a></li>
+            <li><a href="/th/approach/">แนวคิดการทำงาน</a></li>
+            <li><a href="/th/services/">บริการของเรา</a></li>
+            <li><a href="/th/commissioning-reviews/">แพ็กเกจทบทวนความพร้อม</a></li>
+            <li><a href="/th/insights/">บทความทางเทคนิค</a></li>
+            <li><a href="/th/about/">เกี่ยวกับเรา</a></li>
+            <li><a href="/th/contact/">ติดต่อเรา</a></li>
+            <li><a href="/th/privacy/">ประกาศความเป็นส่วนตัว (PDPA)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">แพ็กเกจทบทวนความพร้อม (01–06)</h2>
+          <ul class="footer-links">
+            <li><a href="/th/commissioning-reviews/strategy-and-governance/">01 · กลยุทธ์และโครงสร้างการกำกับดูแล (Strategy &amp; Governance)</a></li>
+            <li><a href="/th/commissioning-reviews/design-commissionability/">02 · ความสามารถในการทดสอบจากแบบ (Design Commissionability)</a></li>
+            <li><a href="/th/commissioning-reviews/construction-and-procurement-readiness/">03 · ความพร้อมด้านการจัดซื้อและงานก่อสร้าง (Construction &amp; Procurement Readiness)</a></li>
+            <li><a href="/th/commissioning-reviews/functional-test-readiness/">04 · ความพร้อมก่อนการทดสอบสมรรถนะระบบ (Functional Test Readiness)</a></li>
+            <li><a href="/th/commissioning-reviews/ist-readiness/">05 · ความพร้อมก่อนการทดสอบระบบแบบบูรณาการ (IST Readiness)</a></li>
+            <li><a href="/th/commissioning-reviews/handover-and-operational-readiness/">06 · ความพร้อมก่อนส่งมอบและเดินระบบจริง (Handover &amp; Operational Readiness)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Cole Opus Asia Co., Ltd. สงวนลิขสิทธิ์</span>
+        <span><a href="/th/privacy/" style="color:var(--coa-warm-ivory);">ประกาศความเป็นส่วนตัว (PDPA)</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

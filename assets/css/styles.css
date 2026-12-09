@@ -1,0 +1,1442 @@
+/* ==========================================================================
+   COLE OPUS ASIA — MASTER BRAND PRODUCTION STYLESHEET (Version 1.0)
+   Visual Direction: Architectural Engineering Minimalism
+   Imports reusable multi-platform design tokens from tokens.css.
+   ========================================================================== */
+
+@import url("tokens.css");
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--coa-header-height) + 24px);
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--coa-font-body);
+  color: var(--coa-carbon-black);
+  background-color: var(--coa-pure-white);
+  line-height: 1.66;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Thai Optical Typography Adjustments (Master Spec §5 & §7) */
+html[lang="th"] body {
+  font-family: var(--coa-font-thai);
+  line-height: 1.84;
+}
+
+html[lang="th"] h1,
+html[lang="th"] h2,
+html[lang="th"] h3,
+html[lang="th"] h4 {
+  font-family: var(--coa-font-thai);
+  letter-spacing: 0 !important;
+  line-height: 1.38;
+}
+
+html[lang="th"] .eyebrow,
+html[lang="th"] .badge,
+html[lang="th"] .mono-label {
+  letter-spacing: 0.01em !important;
+  text-transform: none;
+}
+
+img, svg {
+  max-width: 100%;
+  display: block;
+}
+
+/* Links */
+a {
+  color: var(--coa-carbon-black);
+  text-decoration: underline;
+  text-decoration-color: var(--coa-muted-brass);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color var(--coa-transition), text-decoration-color var(--coa-transition);
+}
+
+a:hover {
+  color: var(--coa-arch-grey);
+  text-decoration-color: var(--coa-carbon-black);
+}
+
+/* WCAG 2.2 AA Focus Indicators */
+:focus-visible {
+  outline: 2px solid var(--coa-carbon-black);
+  outline-offset: 3px;
+}
+
+.band-navy :focus-visible,
+[data-coa-theme="dark"] :focus-visible,
+.site-header :focus-visible,
+.site-footer :focus-visible {
+  outline: 2px solid var(--coa-muted-brass);
+  outline-offset: 3px;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 2000;
+  background: var(--coa-muted-brass);
+  color: var(--coa-carbon-black);
+  font-family: var(--coa-font-heading);
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: var(--coa-radius-sm);
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Containers & Architectural Vertical Rhythm */
+.container {
+  width: 100%;
+  max-width: var(--coa-container-max);
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 44px;
+  }
+}
+
+.section {
+  padding-block: 68px;
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-block: var(--coa-space-12);
+  }
+}
+
+/* ==========================================================================
+   Architectural Surface Bands (Carbon Black, Graphite, Warm Ivory, Pure White)
+   ========================================================================== */
+.band-white {
+  background-color: var(--coa-pure-white);
+  color: var(--coa-carbon-black);
+  border-bottom: 1px solid var(--coa-border-light);
+}
+
+.band-alabaster {
+  background-color: var(--coa-warm-ivory);
+  color: var(--coa-carbon-black);
+  border-bottom: 1px solid var(--coa-border-light);
+}
+
+/* Carbon Black Primary Architectural Surface (#111315) */
+.band-navy {
+  background-color: var(--coa-carbon-black);
+  color: var(--coa-warm-ivory);
+  border-bottom: 1px solid var(--coa-border-dark);
+  background-image:
+    linear-gradient(to right, rgba(242, 240, 233, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 240, 233, 0.032) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Graphite Secondary Dark Architectural Surface (#202428) */
+.band-navy-mid {
+  background-color: var(--coa-graphite);
+  color: var(--coa-warm-ivory);
+  border-top: 1px solid var(--coa-brass-hairline);
+  border-bottom: 1px solid var(--coa-border-dark);
+}
+
+/* Thai Editorial Review Notice Bar */
+.thai-review-banner {
+  background-color: var(--coa-graphite);
+  color: var(--coa-warm-ivory);
+  border-bottom: 1px solid var(--coa-brass-hairline);
+  font-size: var(--coa-text-xs);
+  padding-block: 8px;
+}
+
+.thai-review-banner strong {
+  color: var(--coa-muted-brass);
+  font-family: var(--coa-font-mono);
+}
+
+/* ==========================================================================
+   Global Header & Navigation (Carbon Black + Muted Brass Detailing)
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(17, 19, 21, 0.97);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--coa-border-dark);
+}
+
+.header-inner {
+  min-height: var(--coa-header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  text-decoration: none;
+  color: var(--coa-warm-ivory);
+  flex-shrink: 0;
+  padding-block: 6px;
+}
+
+.brand-lockup:hover {
+  color: var(--coa-pure-white);
+}
+
+/* Master Spec §5: COLE OPUS ASIA wordmark retains uppercase, deliberately spaced appearance */
+.brand-wordmark {
+  font-family: var(--coa-font-heading);
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  line-height: 1.15;
+  color: var(--coa-warm-ivory);
+  display: block;
+  text-transform: uppercase;
+}
+
+.brand-sub {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--coa-font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.2em;
+  color: var(--coa-muted-brass);
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+
+.brand-sub::before,
+.brand-sub::after {
+  content: "";
+  width: 12px;
+  height: 1px;
+  background-color: var(--coa-muted-brass);
+  display: inline-block;
+}
+
+.primary-nav {
+  display: none;
+  align-items: center;
+  gap: 22px;
+}
+
+@media (min-width: 1120px) {
+  .primary-nav {
+    display: flex;
+  }
+}
+
+.nav-link {
+  color: #D2D0C9;
+  text-decoration: none;
+  font-family: var(--coa-font-heading);
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding-block: 8px;
+  border-bottom: 1.5px solid transparent;
+  transition: color var(--coa-transition), border-color var(--coa-transition);
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: var(--coa-warm-ivory);
+  border-bottom-color: rgba(180, 154, 104, 0.5);
+}
+
+.nav-link[aria-current="page"] {
+  color: var(--coa-warm-ivory);
+  font-weight: 600;
+  border-bottom-color: var(--coa-muted-brass);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--coa-arch-grey);
+  border-radius: var(--coa-radius-sm);
+  overflow: hidden;
+  background-color: var(--coa-graphite);
+}
+
+.lang-switch a {
+  padding: 5px 10px;
+  font-family: var(--coa-font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--coa-steel-grey);
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.lang-switch a:hover {
+  color: var(--coa-warm-ivory);
+  background-color: var(--coa-arch-grey);
+}
+
+.lang-switch a[aria-current="true"] {
+  background-color: var(--coa-arch-grey);
+  color: var(--coa-warm-ivory);
+  box-shadow: inset 0 -2px 0 var(--coa-muted-brass);
+}
+
+.header-cta {
+  display: none;
+}
+
+@media (min-width: 1120px) {
+  .header-cta {
+    display: inline-flex;
+  }
+}
+
+.nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--coa-graphite);
+  color: var(--coa-warm-ivory);
+  border: 1px solid var(--coa-arch-grey);
+  border-radius: var(--coa-radius-sm);
+  padding: 8px 13px;
+  font-family: var(--coa-font-heading);
+  font-size: 0.825rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 40px;
+}
+
+@media (min-width: 1120px) {
+  .nav-toggle {
+    display: none;
+  }
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  display: none;
+  background-color: var(--coa-graphite);
+  border-top: 1px solid var(--coa-border-dark);
+  padding: 20px 24px 28px;
+}
+
+.mobile-drawer.is-open {
+  display: block;
+}
+
+.mobile-drawer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 18px;
+}
+
+.mobile-drawer-links a {
+  color: var(--coa-warm-ivory);
+  text-decoration: none;
+  font-family: var(--coa-font-heading);
+  padding: 11px 12px;
+  border-radius: var(--coa-radius-sm);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.mobile-drawer-links a[aria-current="page"] {
+  background-color: var(--coa-arch-grey);
+  color: var(--coa-pure-white);
+  font-weight: 600;
+  border-left: 2px solid var(--coa-muted-brass);
+}
+
+/* ==========================================================================
+   Master Typography Hierarchy (Manrope Headings, Inter Body, IBM Plex Mono Data)
+   ========================================================================== */
+h1, h2, h3, h4 {
+  margin-top: 0;
+  font-family: var(--coa-font-heading);
+  color: var(--coa-carbon-black);
+  font-weight: 600;
+}
+
+.band-navy h1,
+.band-navy h2,
+.band-navy h3,
+.band-navy-mid h2,
+.band-navy-mid h3 {
+  color: var(--coa-warm-ivory);
+}
+
+.hero-h1 {
+  font-size: var(--coa-text-hero);
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.page-h1 {
+  font-size: var(--coa-text-h1);
+  line-height: 1.18;
+  letter-spacing: -0.018em;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.section-h2 {
+  font-size: var(--coa-text-h2);
+  line-height: 1.24;
+  letter-spacing: -0.014em;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.card-h3 {
+  font-size: var(--coa-text-h3);
+  line-height: 1.36;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Eyebrow: IBM Plex Mono + Brushed Brass Hairline */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--coa-font-mono);
+  font-size: var(--coa-text-xs);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--coa-arch-grey);
+  margin-bottom: 14px;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1.5px;
+  background-color: var(--coa-muted-brass);
+  display: inline-block;
+}
+
+.band-navy .eyebrow,
+.band-navy-mid .eyebrow {
+  color: var(--coa-muted-brass);
+}
+
+.lead {
+  font-size: var(--coa-text-lead);
+  line-height: 1.66;
+  color: var(--coa-arch-grey);
+  max-width: var(--coa-prose-max);
+  margin-top: 0;
+}
+
+.band-navy .lead,
+.band-navy-mid .lead {
+  color: #C7C9C8;
+}
+
+.hero-substatement {
+  font-family: var(--coa-font-heading);
+  font-size: clamp(1.15rem, 1.65vw, 1.35rem);
+  font-weight: 500;
+  color: var(--coa-muted-brass);
+  margin: 0 0 18px 0;
+}
+
+.prose p {
+  max-width: var(--coa-prose-max);
+  color: var(--coa-arch-grey);
+  margin-top: 0;
+  margin-bottom: 1.15rem;
+}
+
+.section-header {
+  margin-bottom: 44px;
+  max-width: 780px;
+}
+
+.section-header-split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 44px;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--coa-font-mono);
+  font-size: var(--coa-text-xs);
+  color: var(--coa-steel-grey);
+  margin-bottom: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.breadcrumbs a {
+  color: #C7C9C8;
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  color: var(--coa-warm-ivory);
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   Buttons & Interactive Elements (Restrained Brushed Brass & Carbon Black)
+   ========================================================================== */
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 11px 22px;
+  border-radius: var(--coa-radius-sm);
+  font-family: var(--coa-font-heading);
+  font-size: 0.885rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color var(--coa-transition), border-color var(--coa-transition), color var(--coa-transition);
+}
+
+/* Primary Action on Dark Surfaces: Brushed Muted Brass (#B49A68) with Carbon Black (#111315) ink (6.88:1) */
+.btn-sage {
+  background-color: var(--coa-muted-brass);
+  color: var(--coa-carbon-black);
+  border-color: var(--coa-muted-brass);
+}
+
+.btn-sage:hover {
+  background-color: var(--coa-brass-hover);
+  border-color: var(--coa-brass-hover);
+  color: var(--coa-carbon-black);
+}
+
+/* Primary Action on Light Surfaces: Carbon Black (#111315) with Warm Ivory (#F2F0E9) ink (16.3:1) */
+.btn-navy {
+  background-color: var(--coa-carbon-black);
+  color: var(--coa-warm-ivory);
+  border-color: var(--coa-carbon-black);
+}
+
+.btn-navy:hover {
+  background-color: var(--coa-graphite);
+  border-color: var(--coa-muted-brass);
+  color: var(--coa-pure-white);
+}
+
+.btn-outline-light {
+  background-color: transparent;
+  border-color: rgba(242, 240, 233, 0.34);
+  color: var(--coa-warm-ivory);
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(242, 240, 233, 0.06);
+  border-color: var(--coa-muted-brass);
+  color: var(--coa-pure-white);
+}
+
+.btn-outline-dark {
+  background-color: transparent;
+  border-color: var(--coa-border-light-strong);
+  color: var(--coa-carbon-black);
+}
+
+.btn-outline-dark:hover {
+  border-color: var(--coa-carbon-black);
+  background-color: rgba(17, 19, 21, 0.04);
+  color: var(--coa-carbon-black);
+}
+
+.btn-sm {
+  min-height: 38px;
+  padding: 8px 16px;
+  font-size: 0.8125rem;
+}
+
+/* Technical Reference Badges (IBM Plex Mono) */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--coa-font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: var(--coa-radius-sm);
+}
+
+.badge-navy {
+  background-color: var(--coa-carbon-black);
+  color: var(--coa-warm-ivory);
+  border-left: 2px solid var(--coa-muted-brass);
+}
+
+.badge-sage {
+  background-color: var(--coa-brass-tint-light);
+  color: var(--coa-brass-ink-light);
+  border: 1px solid var(--coa-brass-hairline);
+}
+
+.badge-steel {
+  background-color: var(--coa-warm-ivory);
+  color: var(--coa-arch-grey);
+  border: 1px solid var(--coa-border-light);
+}
+
+.badge-neutral {
+  background-color: #EAE8E1;
+  color: var(--coa-graphite);
+}
+
+/* ==========================================================================
+   Architectural Grids, Panels & Cards
+   ========================================================================== */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+@media (min-width: 980px) {
+  .hero-grid {
+    grid-template-columns: 1.28fr 0.95fr;
+    gap: 56px;
+  }
+}
+
+.hero-context-strip {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 52px;
+  padding-top: 28px;
+  border-top: 1px solid var(--coa-border-dark);
+}
+
+@media (min-width: 768px) {
+  .hero-context-strip {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+}
+
+.context-item strong {
+  display: block;
+  font-family: var(--coa-font-mono);
+  font-size: var(--coa-text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--coa-muted-brass);
+  margin-bottom: 5px;
+}
+
+.context-item span {
+  font-size: var(--coa-text-sm);
+  color: var(--coa-steel-grey);
+}
+
+/* Architectural Schematic Panel (Graphite #202428 + Architectural Grey #363C40) */
+.schematic-panel {
+  background-color: var(--coa-graphite);
+  border: 1px solid var(--coa-arch-grey);
+  border-top: 2px solid var(--coa-muted-brass);
+  border-radius: var(--coa-radius-sm);
+  padding: 24px;
+  box-shadow: var(--coa-shadow-depth);
+}
+
+.schematic-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--coa-arch-grey);
+  font-family: var(--coa-font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--coa-steel-grey);
+}
+
+.grid-2, .grid-3, .grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 720px) {
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 980px) {
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-4 { grid-template-columns: repeat(4, 1fr); }
+}
+
+.card {
+  background-color: var(--coa-pure-white);
+  border: 1px solid var(--coa-border-light);
+  border-radius: var(--coa-radius-sm);
+  padding: 28px;
+  box-shadow: var(--coa-shadow-panel);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-subtle {
+  background-color: var(--coa-warm-ivory);
+  border: 1px solid var(--coa-border-light);
+  border-radius: var(--coa-radius-sm);
+  padding: 26px;
+}
+
+/* Restrained Brushed Brass & Structural Top Accents */
+.card-accent-navy { border-top: 2px solid var(--coa-muted-brass); }
+.card-accent-sage { border-top: 2px solid var(--coa-carbon-black); }
+.card-accent-steel { border-top: 2px solid var(--coa-arch-grey); }
+
+.card p {
+  color: var(--coa-arch-grey);
+  font-size: 0.9375rem;
+  margin-top: 0;
+}
+
+.card-footer-link {
+  padding-top: 16px;
+  margin-top: 18px;
+  border-top: 1px solid var(--coa-border-light);
+  font-family: var(--coa-font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--coa-carbon-black);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.card-footer-link:hover {
+  color: var(--coa-brass-ink-light);
+}
+
+/* Mission Callout */
+.mission-quote-box {
+  border-left: 2px solid var(--coa-muted-brass);
+  padding: 22px 28px;
+  background-color: rgba(17, 19, 21, 0.45);
+  margin-top: 24px;
+}
+
+.mission-quote-box p {
+  margin: 0;
+  font-family: var(--coa-font-heading);
+  font-size: 1.125rem;
+  color: var(--coa-warm-ivory);
+}
+
+/* ==========================================================================
+   Data Visualisation: Continuous Commissioning Lifecycle Module (§8 & §12)
+   ========================================================================== */
+.lifecycle-module {
+  background-color: var(--coa-pure-white);
+  border: 1px solid var(--coa-border-light);
+  border-top: 2px solid var(--coa-carbon-black);
+  border-radius: var(--coa-radius-sm);
+  padding: 24px;
+  box-shadow: var(--coa-shadow-panel);
+}
+
+@media (min-width: 768px) {
+  .lifecycle-module {
+    padding: 34px;
+  }
+}
+
+.lifecycle-spine-svg {
+  width: 100%;
+  height: auto;
+  margin-bottom: 22px;
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .lifecycle-spine-svg {
+    display: block;
+  }
+}
+
+.lifecycle-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 640px) {
+  .lifecycle-tabs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .lifecycle-tabs {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}
+
+.lifecycle-tab {
+  appearance: none;
+  background-color: var(--coa-warm-ivory);
+  border: 1px solid var(--coa-border-light);
+  border-radius: var(--coa-radius-sm);
+  padding: 10px 10px;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--coa-font-heading);
+  color: var(--coa-carbon-black);
+  transition: all var(--coa-transition);
+  min-height: 58px;
+}
+
+.lifecycle-tab:hover {
+  border-color: var(--coa-carbon-black);
+  background-color: var(--coa-pure-white);
+}
+
+.lifecycle-tab[aria-selected="true"] {
+  background-color: var(--coa-carbon-black);
+  border-color: var(--coa-carbon-black);
+  box-shadow: inset 0 2px 0 var(--coa-muted-brass);
+  color: var(--coa-warm-ivory);
+}
+
+.lifecycle-tab .st-num {
+  display: block;
+  font-family: var(--coa-font-mono);
+  font-size: 0.7rem;
+  color: var(--coa-arch-grey);
+  margin-bottom: 3px;
+}
+
+.lifecycle-tab[aria-selected="true"] .st-num {
+  color: var(--coa-muted-brass);
+}
+
+.lifecycle-tab .st-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.lifecycle-progress-row {
+  margin-bottom: 20px;
+}
+
+.lifecycle-progress-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: var(--coa-arch-grey);
+  margin-bottom: 6px;
+}
+
+.lifecycle-progress-track {
+  width: 100%;
+  height: 6px;
+  background-color: #E5E2DA;
+  border-radius: var(--coa-radius-none);
+  overflow: hidden;
+}
+
+.lifecycle-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--coa-carbon-black) 0%, var(--coa-muted-brass) 100%);
+  width: 14%;
+  transition: width 220ms ease-out;
+}
+
+.lifecycle-detail-panel {
+  background-color: var(--coa-warm-ivory);
+  border: 1px solid var(--coa-border-light);
+  border-radius: var(--coa-radius-sm);
+  padding: 26px;
+}
+
+.lifecycle-detail-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--coa-border-light);
+}
+
+.lifecycle-loop-note {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--coa-border-light);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.8125rem;
+  color: var(--coa-arch-grey);
+}
+
+/* ==========================================================================
+   Service Detail Blocks & Review Comparison Matrix
+   ========================================================================== */
+.service-detail-block {
+  background-color: var(--coa-pure-white);
+  border: 1px solid var(--coa-border-light);
+  border-radius: var(--coa-radius-sm);
+  padding: 28px;
+  margin-bottom: 28px;
+  box-shadow: var(--coa-shadow-panel);
+}
+
+@media (min-width: 900px) {
+  .service-detail-block {
+    padding: 40px;
+  }
+}
+
+.service-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+@media (min-width: 900px) {
+  .service-meta-grid {
+    grid-template-columns: 1fr 1.15fr;
+    gap: 36px;
+  }
+}
+
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .check-list.two-col {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 24px;
+  }
+}
+
+.check-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.92rem;
+  color: var(--coa-arch-grey);
+}
+
+.check-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 9px;
+  height: 1.5px;
+  background-color: var(--coa-muted-brass);
+}
+
+/* Architectural Table */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--coa-border-light);
+  border-radius: var(--coa-radius-sm);
+  background: var(--coa-pure-white);
+}
+
+.coa-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+  text-align: left;
+  font-size: 0.885rem;
+}
+
+.coa-table th {
+  background-color: var(--coa-carbon-black);
+  color: var(--coa-warm-ivory);
+  font-family: var(--coa-font-mono);
+  font-weight: 500;
+  padding: 14px 16px;
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--coa-muted-brass);
+}
+
+.coa-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--coa-border-light);
+  vertical-align: top;
+  color: var(--coa-arch-grey);
+}
+
+.coa-table tr:last-child td {
+  border-bottom: none;
+}
+
+.coa-table tr:hover td {
+  background-color: var(--coa-warm-ivory);
+}
+
+/* Interactive Review Explorer */
+.review-explorer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .review-explorer {
+    grid-template-columns: 0.9fr 1.25fr;
+  }
+}
+
+.review-selector-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.review-sel-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  background-color: var(--coa-pure-white);
+  border: 1px solid var(--coa-border-light);
+  border-radius: var(--coa-radius-sm);
+  font-family: var(--coa-font-heading);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--coa-carbon-black);
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--coa-transition);
+}
+
+.review-sel-btn:hover {
+  border-color: var(--coa-carbon-black);
+}
+
+.review-sel-btn[aria-selected="true"] {
+  background-color: var(--coa-carbon-black);
+  border-color: var(--coa-carbon-black);
+  border-left: 3px solid var(--coa-muted-brass);
+  color: var(--coa-warm-ivory);
+  font-weight: 600;
+}
+
+.review-sel-code {
+  font-family: var(--coa-font-mono);
+  font-size: 0.76rem;
+  color: var(--coa-brass-ink-light);
+  margin-right: 10px;
+}
+
+.review-sel-btn[aria-selected="true"] .review-sel-code {
+  color: var(--coa-muted-brass);
+}
+
+/* Boundary Notice Box */
+.boundary-box {
+  background-color: var(--coa-warm-ivory);
+  border-left: 2px solid var(--coa-muted-brass);
+  padding: 16px 20px;
+  font-size: 0.875rem;
+  color: var(--coa-arch-grey);
+}
+
+/* Deliverables Spec List */
+.deliverable-item {
+  padding: 16px 18px;
+  border: 1px solid var(--coa-border-light);
+  border-radius: var(--coa-radius-sm);
+  background-color: var(--coa-pure-white);
+}
+
+.deliverable-item strong {
+  display: block;
+  font-family: var(--coa-font-heading);
+  color: var(--coa-carbon-black);
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+.deliverable-item p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--coa-arch-grey);
+}
+
+/* Insights Filter Bar */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.filter-btn {
+  background-color: var(--coa-pure-white);
+  border: 1px solid var(--coa-border-light);
+  border-radius: var(--coa-radius-sm);
+  padding: 8px 16px;
+  font-family: var(--coa-font-heading);
+  font-size: 0.825rem;
+  font-weight: 500;
+  color: var(--coa-arch-grey);
+  cursor: pointer;
+  min-height: 38px;
+}
+
+.filter-btn[aria-pressed="true"] {
+  background-color: var(--coa-carbon-black);
+  border-color: var(--coa-carbon-black);
+  border-bottom: 2px solid var(--coa-muted-brass);
+  color: var(--coa-warm-ivory);
+}
+
+/* ==========================================================================
+   Form Elements & Functional Validation Status (§4 & §12)
+   ========================================================================== */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .contact-layout {
+    grid-template-columns: 0.85fr 1.25fr;
+    gap: 48px;
+  }
+}
+
+.form-card {
+  background-color: var(--coa-pure-white);
+  border: 1px solid var(--coa-border-light);
+  border-top: 2px solid var(--coa-carbon-black);
+  border-radius: var(--coa-radius-sm);
+  padding: 28px;
+  box-shadow: var(--coa-shadow-depth);
+}
+
+@media (min-width: 768px) {
+  .form-card {
+    padding: 38px;
+  }
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 640px) {
+  .form-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.form-field {
+  margin-bottom: 18px;
+}
+
+.form-field label {
+  display: block;
+  font-family: var(--coa-font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--coa-carbon-black);
+  margin-bottom: 6px;
+}
+
+.req-star {
+  color: var(--coa-status-risk);
+  margin-left: 2px;
+}
+
+.form-control {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 13px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--coa-carbon-black);
+  background-color: var(--coa-pure-white);
+  border: 1px solid var(--coa-border-light-strong);
+  border-radius: var(--coa-radius-sm);
+  transition: border-color var(--coa-transition), box-shadow var(--coa-transition);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--coa-carbon-black);
+  box-shadow: 0 0 0 2px rgba(180, 154, 104, 0.35);
+}
+
+.form-control[aria-invalid="true"] {
+  border-color: var(--coa-status-risk);
+  background-color: var(--coa-status-risk-bg);
+}
+
+textarea.form-control {
+  min-height: 128px;
+  resize: vertical;
+}
+
+.field-error {
+  display: none;
+  color: var(--coa-status-risk);
+  font-size: 0.8rem;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.field-error.is-visible {
+  display: block;
+}
+
+.privacy-safeguard {
+  background-color: var(--coa-warm-ivory);
+  border: 1px solid var(--coa-border-light);
+  border-left: 2px solid var(--coa-muted-brass);
+  padding: 14px 16px;
+  font-size: 0.825rem;
+  color: var(--coa-arch-grey);
+  margin-block: 20px;
+}
+
+.enquiry-result-box {
+  display: none;
+  margin-top: 24px;
+  padding: 22px;
+  border-radius: var(--coa-radius-sm);
+  background-color: var(--coa-status-ready-bg);
+  border: 1px solid var(--coa-status-ready);
+  color: var(--coa-carbon-black);
+}
+
+.enquiry-result-box.is-visible {
+  display: block;
+}
+
+.enquiry-preview-pre {
+  background-color: var(--coa-pure-white);
+  border: 1px solid var(--coa-border-light);
+  padding: 14px;
+  font-family: var(--coa-font-mono);
+  font-size: 0.78rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 220px;
+  overflow-y: auto;
+  margin-block: 12px;
+}
+
+/* ==========================================================================
+   Global Footer (Carbon Black #111315 + Steel Grey #92999E + Muted Brass)
+   ========================================================================== */
+.site-footer {
+  background-color: var(--coa-carbon-black);
+  color: var(--coa-steel-grey);
+  padding-block: 60px 36px;
+  border-top: 1px solid var(--coa-brass-hairline);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--coa-border-dark);
+}
+
+@media (min-width: 860px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 48px;
+  }
+}
+
+.footer-heading {
+  font-family: var(--coa-font-mono);
+  font-size: var(--coa-text-xs);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--coa-muted-brass);
+  margin-bottom: 14px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.footer-links a {
+  color: #C7C9C8;
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.footer-links a:hover {
+  color: var(--coa-warm-ivory);
+  text-decoration: underline;
+  text-decoration-color: var(--coa-muted-brass);
+}
+
+.footer-bottom {
+  padding-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--coa-font-mono);
+  font-size: 0.75rem;
+  color: var(--coa-steel-grey);
+}
+
+/* Utility Helpers */
+.mt-0 { margin-top: 0; }
+.mb-0 { margin-bottom: 0; }
+.mt-4 { margin-top: 16px; }
+.mt-6 { margin-top: 24px; }
+.mt-8 { margin-top: 32px; }
+.text-sm { font-size: var(--coa-text-sm); }
+.text-xs { font-size: var(--coa-text-xs); }
+.font-mono { font-family: var(--coa-font-mono); }
+.muted { color: var(--coa-arch-grey); }
+
+/* Print Stylesheet */
+@media print {
+  .site-header,
+  .site-footer,
+  .btn-row,
+  .thai-review-banner,
+  .filter-bar {
+    display: none !important;
+  }
+  body {
+    color: #000000;
+    background: #FFFFFF;
+    font-size: 11pt;
+  }
+  .band-navy, .band-navy-mid, .band-alabaster {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    border-bottom: 1px solid #CCCCCC;
+  }
+  .band-navy h1, .band-navy h2, .band-navy .lead, .band-navy .hero-substatement {
+    color: #000000 !important;
+  }
+  .section {
+    padding-block: 20pt;
+  }
+  a {
+    color: #000000;
+    text-decoration: none;
+  }
+}
