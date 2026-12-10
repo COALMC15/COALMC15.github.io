@@ -300,6 +300,7 @@ a:hover {
   border-radius: var(--coa-radius-sm);
   overflow: hidden;
   background-color: var(--coa-graphite);
+  flex-shrink: 0;
 }
 
 .lang-switch a {
@@ -327,6 +328,8 @@ a:hover {
 
 .header-cta {
   display: none;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 @media (min-width: 1120px) {
